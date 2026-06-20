@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "year": 2024,
+  "variant": {
+    "slug": "gt",
+    "name": "GT",
+    "kind": "performance_package"
+  },
+  "trim": {
+    "slug": "gt",
+    "name": "GT"
+  },
+  "powertrain": {
+    "drivetrain": "awd",
+    "system_power_kw": 430,
+    "system_torque_nm": 740,
+    "motors": [
+      {
+        "position": "front",
+        "type": "pmsm",
+        "power_kw": 175
+      },
+      {
+        "position": "rear",
+        "type": "pmsm",
+        "power_kw": 303
+      }
+    ]
+  },
+  "battery": {
+    "pack_capacity_kwh_gross": 77.4,
+    "pack_capacity_kwh_net": 74.0
+  },
+  "charging": {
+    "dc": {
+      "max_power_kw": 240,
+      "architecture_voltage_class": "800v"
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "epa",
+        "range_km": 351
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 3.5,
+    "top_speed_kmh": 260
+  },
+  "capacity": {
+    "cargo_l": 490,
+    "frunk_l": 20
+  },
+  "v2x": {
+    "v2l": {
+      "supported": true,
+      "max_power_kw": 3.6
+    }
+  },
+  "sources": [
+    {
+      "type": "regulatory",
+      "title": "2024 Kia EV6 AWD GT — EPA Fuel Economy Guide",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=46968",
+      "accessed_at": "2026-06-20T00:00:00Z"
+    },
+    {
+      "type": "oem",
+      "title": "2024 Kia EV6 GT Specs — Kia US",
+      "url": "https://www.kia.com/us/en/ev6/specs-compare",
+      "accessed_at": "2026-06-20T00:00:00Z"
+    }
+  ]
+}
