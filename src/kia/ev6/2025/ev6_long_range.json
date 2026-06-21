@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "year": 2025,
+  "variant": {
+    "slug": "long_range",
+    "name": "Long Range",
+    "kind": "battery_upgrade"
+  },
+  "trim": {
+    "slug": "wind_rwd",
+    "name": "Wind RWD"
+  },
+  "powertrain": {
+    "drivetrain": "rwd",
+    "system_power_kw": 168,
+    "system_torque_nm": 350,
+    "motors": [
+      {
+        "position": "rear",
+        "type": "pmsm",
+        "power_kw": 168,
+        "torque_nm": 350
+      }
+    ]
+  },
+  "battery": {
+    "pack_capacity_kwh_gross": 84.0,
+    "pack_capacity_kwh_net": 80.0
+  },
+  "charging": {
+    "dc": {
+      "max_power_kw": 233,
+      "architecture_voltage_class": "800v"
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "epa",
+        "range_km": 513
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 7.3,
+    "top_speed_kmh": 185
+  },
+  "weights": {
+    "curb_weight_kg": 2035
+  },
+  "capacity": {
+    "cargo_l": 480,
+    "frunk_l": 52,
+    "towing_braked_kg": 1600
+  },
+  "v2x": {
+    "v2l": {
+      "supported": true,
+      "max_power_kw": 3.6
+    }
+  },
+  "sources": [
+    {
+      "type": "regulatory",
+      "title": "2025 Kia EV6 Long Range RWD — EPA Fuel Economy Guide",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=49097",
+      "accessed_at": "2026-06-20T00:00:00Z"
+    },
+    {
+      "type": "testing_org",
+      "title": "Kia EV6 Long Range AWD — EV Database",
+      "url": "https://ev-database.org/car/3029/Kia-EV6-Long-Range-AWD",
+      "accessed_at": "2026-06-20T00:00:00Z"
+    }
+  ]
+}

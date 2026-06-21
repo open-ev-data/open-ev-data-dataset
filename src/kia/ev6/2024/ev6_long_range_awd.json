@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "year": 2024,
+  "variant": {
+    "slug": "long_range_awd",
+    "name": "Long Range AWD",
+    "kind": "battery_upgrade"
+  },
+  "trim": {
+    "slug": "wind_awd",
+    "name": "Wind AWD"
+  },
+  "powertrain": {
+    "drivetrain": "awd",
+    "system_power_kw": 239,
+    "system_torque_nm": 605,
+    "motors": [
+      {
+        "position": "front",
+        "type": "pmsm",
+        "power_kw": 74
+      },
+      {
+        "position": "rear",
+        "type": "pmsm",
+        "power_kw": 165,
+        "torque_nm": 605
+      }
+    ]
+  },
+  "battery": {
+    "pack_capacity_kwh_gross": 77.4,
+    "pack_capacity_kwh_net": 74.0,
+    "cell_count": 384
+  },
+  "charging": {
+    "dc": {
+      "max_power_kw": 233,
+      "architecture_voltage_class": "800v"
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "epa",
+        "range_km": 454,
+        "notes": "19-inch wheels; 20-inch wheels rated at 406 km (252 miles)"
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 5.2,
+    "top_speed_kmh": 185
+  },
+  "capacity": {
+    "cargo_l": 490,
+    "frunk_l": 20,
+    "towing_braked_kg": 1800,
+    "towing_unbraked_kg": 750
+  },
+  "v2x": {
+    "v2l": {
+      "supported": true,
+      "max_power_kw": 3.6
+    }
+  },
+  "sources": [
+    {
+      "type": "regulatory",
+      "title": "2024 Kia EV6 Long Range AWD (19-inch) — EPA Fuel Economy Guide",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=46969",
+      "accessed_at": "2026-06-20T00:00:00Z"
+    },
+    {
+      "type": "regulatory",
+      "title": "2024 Kia EV6 Long Range AWD (20-inch) — EPA Fuel Economy Guide",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=46970",
+      "accessed_at": "2026-06-20T00:00:00Z"
+    }
+  ]
+}

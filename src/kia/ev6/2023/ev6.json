@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "year": 2023,
+  "trim": {
+    "slug": "light_rwd",
+    "name": "Light RWD"
+  },
+  "markets": ["US"],
+  "availability": {
+    "status": "discontinued",
+    "start_year": 2023,
+    "end_year": 2024
+  },
+  "powertrain": {
+    "drivetrain": "rwd",
+    "system_power_kw": 125,
+    "motors": [
+      {
+        "position": "rear",
+        "type": "pmsm",
+        "power_kw": 125
+      }
+    ]
+  },
+  "battery": {
+    "chemistry": "nmc",
+    "pack_capacity_kwh_gross": 63.7,
+    "pack_capacity_kwh_net": 58.0,
+    "thermal_management": "liquid",
+    "heat_pump": true,
+    "preconditioning": {
+      "supported": true,
+      "modes": ["route_planner"]
+    },
+    "warranty": {
+      "years": 10,
+      "distance_km": 160934
+    }
+  },
+  "charge_ports": [
+    {
+      "kind": "combo",
+      "connector": "ccs1",
+      "location": {
+        "side": "right",
+        "position": "rear"
+      }
+    }
+  ],
+  "charging": {
+    "ac": {
+      "max_power_kw": 11.0,
+      "phases": 1
+    },
+    "dc": {
+      "max_power_kw": 100,
+      "architecture_voltage_class": "400v"
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "epa",
+        "range_km": 373
+      }
+    ]
+  },
+  "capacity": {
+    "cargo_l": 480,
+    "frunk_l": 52
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "2023 Kia EV6 Specs — Kia US",
+      "url": "https://www.kia.com/us/en/ev6/specs-compare",
+      "accessed_at": "2026-06-20T00:00:00Z"
+    },
+    {
+      "type": "regulatory",
+      "title": "2023 Kia EV6 Standard Range RWD — EPA Fuel Economy Guide",
+      "url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=46007",
+      "accessed_at": "2026-06-20T00:00:00Z"
+    }
+  ]
+}
