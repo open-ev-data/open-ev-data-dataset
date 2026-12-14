@@ -126,6 +126,10 @@
       "supported": true,
       "max_power_kw": 3.6,
       "notes": "Official BMW US press release lists Vehicle-to-Home. Via optional V2H adapter: up to 3.6 kW (EVChargingStations citing BMW, $350, from Q1 2027). The official US release also lists Vehicle-to-Vehicle (V2V); the schema has no v2v field. EU activation timing: see v2l notes."
+    },
+    "v2g": {
+      "supported": true,
+      "notes": "Official: the BMW Group / E.ON Vehicle-to-Grid offering (newsroom release, November 18, 2026) explicitly includes the Gen6 models BMW i3, BMW iX4 and BMW iX5 (Germany; BMW Wallbox Professional plus E.ON V2G tariff; connection bonus up to 720 EUR per year; feed-in compensation 42 cents per kWh). This resolves the earlier secondary-source conflict (EVChargingStations: V2G included; eauto-check: 'V2G: No'). No iX5-specific V2G output figure is published in the fetched sources, therefore no max_power_kw is stated."
     }
   },
   "range": {
@@ -240,6 +244,14 @@
       "notes": "'Fully charged, the new BMW iX5 60 xDrive has a range of up to 418-456 miles. All ranges depicted are preliminary BMW AG estimations.' Also 'charges from 10-80% in as fast as about 22 [minutes]'. Direct fetch timed out at draft time; figures from indexed content."
     },
     {
+      "type": "oem",
+      "title": "BIDIRECTIONAL CHARGING FOR NEW BMW MODELS (BMW Group / E.ON V2G)",
+      "publisher": "BMW Group",
+      "url": "https://newsroom.bmwgroup.com/global/bidirectional-charging-for-new-bmw-models-eon-and-the-bmw-group-are-expanding-their-vehicle-to-grid-v2g-offering/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (November 18, 2026). The Vehicle-to-Grid (V2G) offering from the BMW Group and E.ON is now also available for the Gen6 models BMW i3, BMW iX4 and BMW iX5 (Germany; BMW Wallbox Professional plus E.ON V2G tariff; connection bonus up to 720 EUR per year; feed-in compensation 42 cents per kWh). Resolves the secondary-source conflict about V2G support (see v2x.v2g)."
+    },
+    {
       "type": "press",
       "title": "2027 BMW iX5 Specs: Range, Charging, Power, Weight, and Towing",
       "publisher": "BMWBLOG",
@@ -253,7 +265,7 @@
       "publisher": "EVChargingStations (State of Charge)",
       "url": "https://evchargingstations.com/chargingnews/2027-bmw-ix5-range-price",
       "accessed_at": "2026-12-14T00:00:00Z",
-      "notes": "Full article fetched 2026-12-14 (Nov 16, 2026). EPA documents: total pack capacity 147.8 kWh, pack voltage 705 V. Published EPA ratings 418-456 mi (456 = 21-inch summer, 447 = 21-inch all-season, 426 = 22-inch summer, 418 = 22-inch all-season). EPA consumption 82-89 MPGe (379-411 Wh/mi incl. charging losses). NACS inlet rear right (US); CCS1/J1772 via adapters. US 15.4 kW onboard charger. V2L adapter up to 2.4 kW ($195, Q4 2026); V2H adapter up to 3.6 kW ($350, Q1 2027); claims V2G included (conflicts with eauto-check 'V2G: No' - therefore omitted). 46120 cells (46 mm x 120 mm), cell-to-pack; AESC as cell supplier 'as far as we know' (unconfirmed); pack split into two 400 V sections."
+      "notes": "Full article fetched 2026-12-14 (Nov 16, 2026). EPA documents: total pack capacity 147.8 kWh, pack voltage 705 V. Published EPA ratings 418-456 mi (456 = 21-inch summer, 447 = 21-inch all-season, 426 = 22-inch summer, 418 = 22-inch all-season). EPA consumption 82-89 MPGe (379-411 Wh/mi incl. charging losses). NACS inlet rear right (US); CCS1/J1772 via adapters. US 15.4 kW onboard charger. V2L adapter up to 2.4 kW ($195, Q4 2026); V2H adapter up to 3.6 kW ($350, Q1 2027); claims V2G included (corroborated by the official BMW/E.ON release of November 18, 2026; eauto-check's 'V2G: No' is superseded). 46120 cells (46 mm x 120 mm), cell-to-pack; AESC as cell supplier 'as far as we know' (unconfirmed); pack split into two 400 V sections."
     },
     {
       "type": "press",
@@ -277,7 +289,7 @@
       "publisher": "eauto-check.de",
       "url": "https://eauto-check.de/en/car/bmw-ix5-60-xdrive-3664",
       "accessed_at": "2026-12-14T00:00:00Z",
-      "notes": "Heat pump standard; V2L yes (listed 3.7 kW - conflicts with EVChargingStations adapter figure 2.4 kW, output therefore omitted); V2H (DC) yes; V2G no (conflicts with EVChargingStations - V2G omitted); DC 10-80% approx 23 min at up to 460 kW. Also lists platform 'BMW CLAR' (not verified). Read via indexed content at draft time."
+      "notes": "Heat pump standard; V2L yes (listed 3.7 kW - conflicts with EVChargingStations adapter figure 2.4 kW, output therefore omitted); V2H (DC) yes; V2G no (superseded by the official BMW/E.ON release of November 18, 2026 - V2G confirmed, see v2x.v2g); DC 10-80% approx 23 min at up to 460 kW. Also lists platform 'BMW CLAR' (not verified). Read via indexed content at draft time."
     },
     {
       "type": "press",
@@ -291,6 +303,6 @@
   "metadata": {
     "created_at": "2026-12-14T00:00:00Z",
     "data_quality": "partially_verified",
-    "internal_notes": "Draft prepared 2026-12-14 for upstream contribution. Market-specific differences documented in notes (US vs EU: battery net 144/141 kWh, AC 15.4/22 kW, DC 10-80% 22/23 min, port NACS/CCS2). Official EU consumption figure not confirmed at announcement (global release: 'Provisional figures ... EnVKV data not available yet'); efficiency omitted - spans (EPA 379-411 Wh/mi; WLTP 19.8-23.9 kWh/100 km) documented in source notes. 0-60 mph 4.4 s is a BMW estimate (preliminary). Gross 147.8 kWh from EPA documents via EVChargingStations. Doors=5 per dataset convention for BMW SUVs (tailgate counted); US sources count 4 doors."
+    "internal_notes": "Draft prepared 2026-12-14 for upstream contribution. Market-specific differences documented in notes (US vs EU: battery net 144/141 kWh, AC 15.4/22 kW, DC 10-80% 22/23 min, port NACS/CCS2). Official EU consumption figure not confirmed at announcement (global release: 'Provisional figures ... EnVKV data not available yet'); efficiency omitted - spans (EPA 379-411 Wh/mi; WLTP 19.8-23.9 kWh/100 km) documented in source notes. 0-60 mph 4.4 s is a BMW estimate (preliminary). Gross 147.8 kWh from EPA documents via EVChargingStations. Doors=5 per dataset convention for BMW SUVs (tailgate counted); US sources count 4 doors. Update 2026-12-14 (second commit): v2g added as supported true per the official BMW/E.ON release of November 18, 2026 (previously omitted due to conflicting secondary reports; the official release resolves the conflict)."
   }
 }
