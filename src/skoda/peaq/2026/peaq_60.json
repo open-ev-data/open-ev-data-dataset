@@ -1,0 +1,161 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "year": 2026,
+  "trim": {
+    "slug": "60",
+    "name": "60"
+  },
+  "markets": ["DE", "NL"],
+  "availability": {
+    "status": "production",
+    "start_year": 2026,
+    "notes": "Orderable since June 2026 in the Netherlands and Germany (ev-database.org); not available in the United Kingdom (ev-database.org). The Swedish launch (week 43, October 2026) centres on the Peaq 90 and 90x (vwgroup.se). Built on the VW MEB+ platform in Mladá Boleslav."
+  },
+  "powertrain": {
+    "drivetrain": "rwd",
+    "system_power_kw": 150,
+    "system_torque_nm": 350,
+    "motors": [
+      {
+        "position": "rear",
+        "type": "pmsm",
+        "power_kw": 150,
+        "torque_nm": 350
+      }
+    ]
+  },
+  "battery": {
+    "chemistry": "nmc",
+    "pack_capacity_kwh_gross": 63,
+    "pack_capacity_kwh_net": 59,
+    "cell_count": 108,
+    "module_count": 9,
+    "pack_voltage_nominal_v": 397,
+    "preconditioning": {
+      "supported": true,
+      "modes": ["auto_via_navigation"],
+      "notes": "Battery preconditioning supported incl. automatic via navigation (ev-database.org)."
+    }
+  },
+  "charging": {
+    "ac": {
+      "max_power_kw": 11,
+      "notes": "Onboard charger max 11 kW (ev-database.org). 0-100% at 11 kW: 6 h 30 min (ev-database.org, Peaq 60)."
+    },
+    "dc": {
+      "max_power_kw": 160,
+      "architecture_voltage_class": "400v",
+      "notes": "Maximum 160 kW DC, 10-80% in 27 min (ev-database.org claimed specification; Škoda press kit: Peaq 60 reaches 80% in 27 min). Average approx 95 kW over 10-80% (ev-database.org). 400 V architecture."
+    },
+    "charging_time": {
+      "dc": [
+        {
+          "charger_power_kw": 160,
+          "from_soc_percent": 10,
+          "to_soc_percent": 80,
+          "time_min": 27,
+          "notes": "Peaq 60 (ev-database.org claimed specification 160 kW / 10-80% / 27 min; Škoda press kit 27 min)."
+        }
+      ],
+      "ac": [
+        {
+          "power_kw": 11,
+          "from_soc_percent": 0,
+          "to_soc_percent": 100,
+          "time_min": 390,
+          "notes": "0-100% at 11 kW: 6 h 30 min = 390 min (ev-database.org, Peaq 60)."
+        }
+      ]
+    },
+    "protocols": {
+      "dc": ["iso_15118_2"],
+      "plug_and_charge": true,
+      "notes": "Plug & Charge supported, ISO 15118-2 (ev-database.org). Autocharge not supported."
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "wltp",
+        "range_km": 459,
+        "notes": "Peaq 60: 459 km WLTP (ev-database.org TEL; auto-data.net 459 km). Škoda press kit: 'over 450 kilometres'. ev-database.org TEH 386 km."
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 8.4,
+    "top_speed_kmh": 160
+  },
+  "weights": {
+    "curb_weight_kg": 2125,
+    "gross_vehicle_weight_kg": 2657,
+    "max_payload_kg": 607,
+    "roof_load_kg": 75
+  },
+  "capacity": {
+    "cargo_l": 935,
+    "cargo_max_l": 2150,
+    "frunk_l": 37,
+    "towing_braked_kg": 1800,
+    "towing_unbraked_kg": 750,
+    "towing_vertical_load_kg": 72
+  },
+  "pricing": {
+    "msrp": [
+      {
+        "currency": "EUR",
+        "amount": 49900,
+        "country": "DE",
+        "year": 2026,
+        "notes": "Germany recommended retail price (ev-database.org)."
+      },
+      {
+        "currency": "EUR",
+        "amount": 49990,
+        "country": "NL",
+        "year": 2026,
+        "notes": "Netherlands recommended retail price (ev-database.org)."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "Škoda Peaq Press Kit 2 – Battery and powertrain variants",
+      "publisher": "Škoda Auto",
+      "url": "https://www.skoda-storyboard.com/en/press-kits/skoda-peaq-press-kit-2/battery-and-powertrain-variants-the-longest-rangeof-any-skoda-electric-model/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (21 September 2026). Peaq 60: smaller battery 63 kWh gross / 59 kWh net (9 modules, NMC), RWD, 150 kW, 350 Nm, 0-100 8.4 s, top speed 160 km/h, range over 450 km, 10-80% in 27 min. Rear axle permanent-magnet synchronous motor."
+    },
+    {
+      "type": "press",
+      "title": "Škoda Peaq 60 (MY27) (2026) price and specifications",
+      "publisher": "ev-database.org",
+      "url": "https://ev-database.org/car/3658/Skoda-Peaq-60",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full page fetched 2026-12-14. Peaq 60: nominal 63.0 kWh / useable 59.0 kWh NMC, 400 V, 108 cells, 108s1p, nominal voltage 397 V, warranty 8 years/160,000 km. DC max 160 kW (avg 95 kW), 10-80% 27 min; AC 11 kW, 0-100% 6 h 30 min; Plug & Charge ISO 15118-2; preconditioning auto via navigation; V2L 3.6 kW AC. 0-100 8.4 s; top speed 160 km/h; 150 kW (204 PS) / 350 Nm; RWD; WLTP 459 km (TEL) / 386 km (TEH). Unladen 2125 kg, GVW 2657 kg, payload 607 kg, roof load 75 kg; cargo 935/2150 L, frunk 37 L; towing braked 1800 kg / unbraked 750 kg / vertical 72 kg; 7 seats. Prices: NL EUR 49,990, DE EUR 49,900; UK not available. Available since June 2026 (NL/DE). Euro NCAP 5 stars (2026)."
+    },
+    {
+      "type": "press",
+      "title": "Skoda Peaq 60 – Full specs",
+      "publisher": "evkx.net",
+      "url": "https://evkx.net/models/skoda/peaq/peaq_60/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Corroborates Peaq 60: maximum power 150 kW (204 hp), total torque 350 Nm, 0-100 km/h 8.4 s, top speed 160 km/h."
+    },
+    {
+      "type": "press",
+      "title": "Skoda Peaq 60 63 kWh (204 Hp) Electric technical specs",
+      "publisher": "auto-data.net",
+      "url": "https://www.auto-data.net/en/skoda-peaq-60-63-kwh-204hp-electric-57356",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Corroborates Peaq 60: 63 kWh, 204 hp (150 kW), electric range 459 km, 0-100 km/h 8.4 s, top speed 160 km/h."
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-12-14T00:00:00Z",
+    "data_quality": "verified",
+    "internal_notes": "Draft prepared 2026-12-14. Variant of the Peaq (year base = Peaq 90 in peaq.json). The Peaq 60 uses the smaller 63/59 kWh NMC battery (vs 91/86 in the 90/90x), lower output (150 kW RWD), shorter range (459 km) and lower DC peak (160 kW vs 199 kW); these are overridden here. Charge port, V2X and links are inherited from the year base. Markets restricted to DE/NL: ev-database.org lists the Peaq 60 as not available in the UK and the Swedish launch centres on the 90/90x (vwgroup.se)."
+  }
+}

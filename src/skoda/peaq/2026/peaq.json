@@ -1,0 +1,205 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "year": 2026,
+  "trim": {
+    "slug": "90",
+    "name": "90"
+  },
+  "markets": ["SE", "DE", "GB", "NL", "ES"],
+  "availability": {
+    "status": "production",
+    "start_year": 2026,
+    "notes": "World premiere June 22, 2026 (livestream). Built on the VW MEB+ platform, produced in Mladá Boleslav. Orderable since June 2026 (NL/DE) and August 2026 (UK) per ev-database.org. Sweden: market launch from week 43 (October) 2026, price from 654,900 SEK (Peaq 90 Selection Explore Edition, vwgroup.se press release 23 June 2026). ev-database.org labels the model MY27; the dataset year is set to 2026 (European launch year)."
+  },
+  "powertrain": {
+    "drivetrain": "rwd",
+    "system_power_kw": 210,
+    "system_torque_nm": 545,
+    "motors": [
+      {
+        "position": "rear",
+        "type": "pmsm",
+        "power_kw": 210,
+        "torque_nm": 545
+      }
+    ]
+  },
+  "battery": {
+    "chemistry": "nmc",
+    "pack_capacity_kwh_gross": 91,
+    "pack_capacity_kwh_net": 86,
+    "cell_count": 208,
+    "module_count": 13,
+    "pack_voltage_nominal_v": 383,
+    "heat_pump": true,
+    "preconditioning": {
+      "supported": true,
+      "modes": ["auto_via_navigation"],
+      "notes": "Battery preconditioning supported incl. automatic via navigation (ev-database.org)."
+    }
+  },
+  "charge_ports": [
+    {
+      "kind": "combo",
+      "connector": "ccs2",
+      "location": {
+        "side": "right",
+        "position": "rear"
+      },
+      "notes": "CCS2 combo (Type 2 AC + CCS DC), right side rear (ev-database.org; evkx.net)."
+    }
+  ],
+  "charging": {
+    "ac": {
+      "max_power_kw": 11,
+      "notes": "Onboard charger max 11 kW (ev-database.org; a 22 kW point is limited to 11 kW). 0-100% at 11 kW: 9 h 15 min (ev-database.org, Peaq 90)."
+    },
+    "dc": {
+      "max_power_kw": 199,
+      "architecture_voltage_class": "400v",
+      "notes": "Maximum 199 kW DC, 10-80% in 28 min (ev-database.org claimed specification; Škoda press kit: 10-80% in 28 min for the 91 kWh battery). Average approx 130 kW over 10-80% (ev-database.org). 400 V architecture."
+    },
+    "charging_time": {
+      "dc": [
+        {
+          "charger_power_kw": 199,
+          "from_soc_percent": 10,
+          "to_soc_percent": 80,
+          "time_min": 28,
+          "notes": "Peaq 90 (ev-database.org claimed specification 199 kW / 10-80% / 28 min; Škoda press kit 28 min)."
+        }
+      ],
+      "ac": [
+        {
+          "power_kw": 11,
+          "from_soc_percent": 0,
+          "to_soc_percent": 100,
+          "time_min": 555,
+          "notes": "0-100% at 11 kW: 9 h 15 min = 555 min (ev-database.org, Peaq 90)."
+        }
+      ]
+    },
+    "protocols": {
+      "dc": ["iso_15118_2"],
+      "plug_and_charge": true,
+      "notes": "Plug & Charge supported, ISO 15118-2 (ev-database.org). Autocharge not supported (ev-database.org)."
+    }
+  },
+  "v2x": {
+    "v2l": {
+      "supported": true,
+      "max_power_kw": 3.6,
+      "notes": "Vehicle-to-Load via a 230 V socket in the luggage compartment or a V2L adapter at the charging port, max 3.6 kW AC (Škoda press kit; ev-database.org)."
+    },
+    "v2h": {
+      "supported": true,
+      "notes": "Vehicle-to-Home via a compatible DC bidirectional wallbox (AmbiCHARGE Home 11 kW DC certified for the Peaq, Škoda press kit). ev-database.org lists V2H via DC as announced, 10 kW DC."
+    },
+    "v2g": {
+      "supported": true,
+      "notes": "The Peaq can supply electricity to the grid together with compatible charging equipment (vwgroup.se: 'förse både hem och elnät med elektricitet'; Škoda press kit: bidirectional charging). ev-database.org lists V2G via DC as announced, 10 kW DC."
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "wltp",
+        "range_km": 647,
+        "notes": "Peaq 90: 647 km WLTP (ev-database.org TEL; auto-data.net 647 km). Škoda press kit: 'more than 640 kilometres' - the longest range of any all-electric Škoda. vwgroup.se (launch, June 2026) stated over 628 km; ev-database.org TEH 550 km."
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 7.1,
+    "top_speed_kmh": 180
+  },
+  "weights": {
+    "curb_weight_kg": 2309,
+    "gross_vehicle_weight_kg": 2830,
+    "max_payload_kg": 596,
+    "roof_load_kg": 75
+  },
+  "capacity": {
+    "cargo_l": 935,
+    "cargo_max_l": 2150,
+    "frunk_l": 37,
+    "towing_braked_kg": 1800,
+    "towing_unbraked_kg": 750,
+    "towing_vertical_load_kg": 72
+  },
+  "pricing": {
+    "msrp": [
+      {
+        "currency": "SEK",
+        "amount": 654900,
+        "country": "SE",
+        "year": 2026,
+        "notes": "Peaq 90 Selection Explore Edition incl. towbar and metallic (vwgroup.se press release 23 June 2026). Sweden launch from week 43 (October) 2026."
+      },
+      {
+        "currency": "EUR",
+        "amount": 57900,
+        "country": "DE",
+        "year": 2026,
+        "notes": "Germany recommended retail price (ev-database.org)."
+      },
+      {
+        "currency": "EUR",
+        "amount": 54990,
+        "country": "NL",
+        "year": 2026,
+        "notes": "Netherlands recommended retail price (ev-database.org)."
+      },
+      {
+        "currency": "GBP",
+        "amount": 51980,
+        "country": "GB",
+        "year": 2026,
+        "notes": "United Kingdom recommended retail price (ev-database.org)."
+      }
+    ]
+  },
+  "links": {
+    "manufacturer_url": "https://www.skoda-auto.com/models/range/peaq"
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "Škoda Peaq Press Kit 2 – Battery and powertrain variants",
+      "publisher": "Škoda Auto",
+      "url": "https://www.skoda-storyboard.com/en/press-kits/skoda-peaq-press-kit-2/battery-and-powertrain-variants-the-longest-rangeof-any-skoda-electric-model/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (21 September 2026). Two batteries: 63 kWh gross / 59 kWh net (9 modules, NMC) and 91 kWh gross / 86 kWh net (13 modules, NMC, highest-capacity Škoda battery), both made in Mladá Boleslav. Three variants 60/90/90x, outputs 150-220 kW, RWD or AWD. Peaq 90: RWD, 210 kW, 545 Nm, 0-100 7.1 s, top speed 180 km/h, range more than 640 km, 10-80% in 28 min, towing braked up to 1,800 kg. Peaq 60: RWD, 150 kW, 350 Nm, 0-100 8.4 s, top speed 160 km/h, range over 450 km, 10-80% in 27 min. Peaq 90x: AWD, 220 kW, 0-100 6.7 s, top speed 180 km/h, range exceeds 610 km, towing braked up to 2,000 kg. Rear axle permanent-magnet synchronous motor; on the 90x the front axle is an asynchronous motor. Bidirectional charging (V2L via 230 V socket or adapter; V2H via DC bidirectional wallbox, AmbiCHARGE Home 11 kW DC certified). Optional next-generation heat pump. One-pedal driving (B mode)."
+    },
+    {
+      "type": "press",
+      "title": "Škoda Peaq 90 (MY27) (2026) price and specifications",
+      "publisher": "ev-database.org",
+      "url": "https://ev-database.org/car/3659/Skoda-Peaq-90",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full page fetched 2026-12-14. Peaq 90: nominal 91.0 kWh / useable 86.0 kWh NMC, 400 V, 208 cells, 104s2p, nominal voltage 383 V, prismatic, warranty 8 years/160,000 km. DC max 199 kW (avg 130 kW), 10-80% 28 min; AC 11 kW, 0-100% 9 h 15 min; Plug & Charge ISO 15118-2; preconditioning auto via navigation; V2L 3.6 kW AC; V2H/V2G via DC announced 10 kW. 0-100 7.1 s; top speed 180 km/h; 210 kW (286 PS) / 545 Nm; RWD; WLTP 647 km (TEL) / 550 km (TEH). Unladen 2309 kg, GVW 2830 kg, payload 596 kg, roof load 75 kg; cargo 935/2150 L, frunk 37 L; towing braked 1800 kg / unbraked 750 kg / vertical 72 kg; 7 seats; heat pump varies by country. Prices: UK GBP 51,980, NL EUR 54,990, DE EUR 57,900. Euro NCAP 5 stars (2026)."
+    },
+    {
+      "type": "oem",
+      "title": "Nya Škoda Peaq – märkets elektriska flaggskepp (Swedish launch press release)",
+      "publisher": "Volkswagen Group Sverige / Škoda Auto",
+      "url": "https://www.vwgroup.se/nyheter--media/pressmeddelanden/2026/06/nya-koda-peaq--markets-elektriska-flaggskepp-med-plats-for-sju-och-en-rackvidd-pa-over-628-kilometer/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (23 June 2026). Sweden: launch from week 43 (October) 2026, price from 654,900 SEK (Peaq 90 Selection Explore Edition); 90X Selection 694,900; 90 Sportline 713,500; 90X Sportline 753,500. Peaq 90 + 90x use a 91 kWh battery (largest ever in an electric Škoda); Peaq 90 RWD 210 kW (286 hk), Peaq 90x AWD up to 220 kW (299 hk); range over 628 (90) / 596 (90x) km per this June release. Length 4,874 mm, wheelbase 2,965 mm, drag coefficient 0.249. Seven seats; 935 L boot in the five-seat configuration; frunk 37 L. Bidirectional charging (V2L; can supply home and grid). Towing up to 2,000 kg. Next-generation heat pump (new model feature). MEB+ platform, produced in Mladá Boleslav."
+    },
+    {
+      "type": "press",
+      "title": "Skoda Peaq 90 91 kWh (286 hp) Electric technical specs",
+      "publisher": "auto-data.net",
+      "url": "https://www.auto-data.net/en/skoda-peaq-90-91-kwh-286hp-electric-57358",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Corroborates Peaq 90: 91 kWh, 286 hp (210 kW), electric range 647 km, 0-100 km/h 7.1 s, top speed 180 km/h."
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-12-14T00:00:00Z",
+    "data_quality": "verified",
+    "internal_notes": "Draft prepared 2026-12-14 for upstream contribution. Year base = Peaq 90 (RWD, 91 kWh). The Peaq 60 (smaller 63/59 kWh battery, 150 kW RWD) and Peaq 90x (AWD, 220 kW) are separate variant files (peaq_60.json, peaq_90x.json). Seats: the Peaq is offered with seven seats (ev-database.org, Wikipedia 'first Škoda BEV with seven seats') and also as a five-seater; body.seats is set to 7 and the 935 L boot figure corresponds to the five-seat / second-row configuration (Škoda press kit; vwgroup.se). Heat pump is optional / varies by country (Škoda press kit; ev-database.org). Range: press kit 'more than 640 km' and ev-database/auto-data 647 km used; the June vwgroup launch figure (over 628 km) is an earlier preliminary value. V2G confirmed by vwgroup.se ('förse både hem och elnät') and the Škoda press kit; ev-database.org lists it as announced (10 kW DC)."
+  }
+}
