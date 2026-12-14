@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schema.json",
+  "schema_version": "1.0.0",
+  "make": {
+    "slug": "bmw",
+    "name": "BMW"
+  },
+  "model": {
+    "slug": "ix4",
+    "name": "iX4"
+  },
+  "vehicle_type": "suv",
+  "body": {
+    "style": "suv",
+    "doors": 5,
+    "seats": 5,
+    "platform": "NA7",
+    "drag_coefficient_cd": 0.23
+  },
+  "dimensions": {
+    "length_mm": 4782,
+    "width_mm": 1895,
+    "width_with_mirrors_mm": 2093,
+    "height_mm": 1595,
+    "wheelbase_mm": 2897
+  }
+}

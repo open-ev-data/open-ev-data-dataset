@@ -1,0 +1,164 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "make": {
+    "slug": "bmw",
+    "name": "BMW"
+  },
+  "model": {
+    "slug": "ix4",
+    "name": "iX4"
+  },
+  "vehicle_type": "suv",
+  "year": 2027,
+  "variant": {
+    "slug": "m60xdrive",
+    "name": "M60 xDrive",
+    "kind": "performance_package"
+  },
+  "trim": {
+    "slug": "m60xdrive",
+    "name": "M60 xDrive"
+  },
+  "markets": [
+    "DE",
+    "GB",
+    "US",
+    "CA",
+    "AU"
+  ],
+  "availability": {
+    "status": "announced",
+    "start_year": 2027,
+    "notes": "Range-topping M Performance model (Gen6 M eDrive). Orders from January 2027 (global release; bmwusa.com M-series page: 'available to order in early 2027'). Market launch spring 2027 (UK release) / later in 2027 (Canada release; Australia per thesupercarblog/whichcar.com.au). Pricing to be announced (UK release: 'to be announced')."
+  },
+  "powertrain": {
+    "drivetrain": "awd",
+    "system_power_kw": 450,
+    "system_torque_nm": 875
+  },
+  "battery": {
+    "pack_capacity_kwh_net": 108.7
+  },
+  "charge_ports": [
+    {
+      "kind": "combo",
+      "connector": "ccs2",
+      "location": {
+        "side": "right",
+        "position": "rear"
+      },
+      "notes": "European markets: CCS2 combo (Type 2 AC + CCS DC), rear right (ev-database.org; port location per official Canada release)."
+    },
+    {
+      "kind": "combo",
+      "connector": "nacs",
+      "location": {
+        "side": "right",
+        "position": "rear"
+      },
+      "notes": "North American markets: NACS (SAE J3400) standard (official Canada release); rear right; CCS1/J1772 via adapters."
+    }
+  ],
+  "charging": {
+    "ac": {
+      "max_power_kw": 22,
+      "notes": "22 kW AC charging standard on the M60 xDrive (UK official release)."
+    },
+    "dc": {
+      "max_power_kw": 400,
+      "architecture_voltage_class": "800v",
+      "notes": "Official: maximum 400 kW (UK/global releases). Ten minutes of charging adds up to 224 miles of range (WLTP cycle, ISO 12906; UK release). The 10-80% time is not officially published for the M60 xDrive (electrive claims 21 min for all trims - not included as official-only data). New Gen6 EESM variant at the rear axle: newly developed stator, 420 A inverter (vs 300 A), longer ratio, higher maximum usable rotor speed (official Canada release); its individual output is not published."
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "wltp",
+        "range_km": 777,
+        "notes": "Provisional: up to 777 km (483 miles) (global release footnotes 1/4: 'no binding WLTP values are currently available'; UK table: 483 mi)."
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 3.9,
+    "acceleration_0_60_mph_s": 3.7,
+    "top_speed_kmh": 240
+  },
+  "wheels_tires": {
+    "standard_wheel_size_in": 21,
+    "optional_wheel_sizes_in": [
+      22
+    ],
+    "notes": "21-inch M light-alloy wheels standard; specially developed 21-inch wheels with high-performance tires and exclusive 22-inch M aerodynamic wheels (style 1052 M) as options (official Canada/UK releases). Also: electronically controlled M Sport differential at the rear axle, Adaptive M suspension standard, Boost and M Mode (official Canada release)."
+  },
+  "pricing": {
+    "msrp": []
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "THE NEW BMW iX4 (Global press release)",
+      "publisher": "BMW Group",
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-ix4/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. M60 xDrive: 450 kW / 612 hp (provisional), 875 Nm (645 lb-ft), 0-100 km/h in 3.9 s (provisional), electronically limited top speed 240 km/h (149 mph, provisional), maximum range up to 777 km (483 miles, provisional); EnVKV consumption range 20.2-17.1 kWh/100 km (official range, omitted from the single-value efficiency field); orders from January 2027; M Sport package, Iconic Glow, adaptive M suspension, M Sport differential details."
+    },
+    {
+      "type": "oem",
+      "title": "THE FIRST-EVER BMW iX4 (UK press release)",
+      "publisher": "BMW Group / BMW (UK)",
+      "url": "https://newsroom.bmwgroup.com/emea/the-first-ever-bmw-ix4/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. UK table: M60 xDrive 612 hp, 875 Nm, 0-62 mph 3.9 s, 149 mph, up to 483 mi WLTP, price to be announced; 108.7 kWh usable battery; 400 kW DC; 224 miles added in ten minutes; 22 kW AC standard; 21-inch wheels standard, exclusive 22-inch M aerodynamic option; Harman Kardon standard; spring 2027 availability; M Yellow headlights, M rear spoiler."
+    },
+    {
+      "type": "oem",
+      "title": "THE NEW BMW iX4 (Canada / North America press release)",
+      "publisher": "BMW Group / BMW of North America",
+      "url": "https://newsroom.bmwgroup.com/americas/en-ca/the-new-bmw-ix4",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. M60 xDrive North America: combined 603 hp / 645 lb-ft (the 875 Nm official figure equals 645.4 lb-ft), 3.9 s to 100 km/h (estimated), electronically governed top speed 240 km/h; new Gen6 EESM variant at the rear axle (newly developed stator, 420 A inverter vs 300 A, longer ratio, higher maximum usable rotor speed); front ASM 165 hp / 188 lb-ft (= 123 kW / 255 Nm converted, every variant); 'coming later in 2027'; M-specific application, M Sport differential, adaptive M suspension standard, Boost/M modes, M Sport steering wheel with red marker."
+    },
+    {
+      "type": "oem",
+      "title": "BMW iX4 SUV (NA7) model page (Germany)",
+      "publisher": "BMW",
+      "url": "https://www.bmw.de/de/neufahrzeuge/x/suv/bmw-ix4.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Official German model page (model-level: NA7 designation, dimensions). Direct fetch timed out at draft time."
+    },
+    {
+      "type": "oem",
+      "title": "BMW iX4 M60 xDrive: Model overview, features, and specs (United States)",
+      "publisher": "BMW of North America",
+      "url": "https://www.bmwusa.com/vehicles/m-series/suv/bmw-ix4-m-models.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed snippet: 'Experience pure power, captivating control, and all-electric M Performance with the BMW iX4 M60 xDrive. Available to order in early 2027.' Direct fetch timed out at draft time."
+    },
+    {
+      "type": "oem",
+      "title": "BIDIRECTIONAL CHARGING FOR NEW BMW MODELS (BMW Group / E.ON V2G)",
+      "publisher": "BMW Group",
+      "url": "https://newsroom.bmwgroup.com/global/bidirectional-charging-for-new-bmw-models-eon-and-the-bmw-group-are-expanding-their-vehicle-to-grid-v2g-offering/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (November 18, 2026). The V2G offering explicitly includes the BMW iX4 (Germany)."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX4 rolls off production line alongside iX3 in Debrecen",
+      "publisher": "electrive.com",
+      "url": "https://electrive.com/2026/11/23/bmw-ix4-rolls-off-production-line-alongside-ix3-in-debrecen",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. The M60 xDrive follows slightly later; two variants at launch in March 2027. Table errors documented in the year-base source notes (including the '60 xDrive' header typo for the M60 column)."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX4 to arrive in Australia next year with a $103,900 starting price",
+      "publisher": "thesupercarblog.com",
+      "url": "https://www.thesupercarblog.com/bmw-ix4-to-arrive-in-australia-next-year-with-a-103900-starting-price/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed content: Australia from AUD 103,900 (40 xDrive) / AUD 119,900 (50 xDrive); 'BMW will also add an M60 xDrive flagship later in 2027'. Australia market presence for the M60. Read via indexed content at draft time."
+    }
+  ]
+}

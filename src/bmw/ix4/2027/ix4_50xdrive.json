@@ -1,0 +1,248 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "make": {
+    "slug": "bmw",
+    "name": "BMW"
+  },
+  "model": {
+    "slug": "ix4",
+    "name": "iX4"
+  },
+  "vehicle_type": "suv",
+  "year": 2027,
+  "variant": {
+    "slug": "50xdrive",
+    "name": "50 xDrive"
+  },
+  "trim": {
+    "slug": "50xdrive",
+    "name": "50 xDrive"
+  },
+  "markets": [
+    "DE",
+    "GB",
+    "US",
+    "CA",
+    "AU"
+  ],
+  "availability": {
+    "status": "announced",
+    "start_year": 2027,
+    "notes": "Launch model in both Europe and North America. World premiere October 8, 2026; orders opened October 2026 (Germany: orderable since October 2026 per ev-database.org). Series production began early November 2026 at Plant Debrecen. North American launch March 2027 (Canada release); Europe/UK launch March 2027 with UK first deliveries from March 6, 2027 (UK release). Australia: from 2027 (whichcar.com.au)."
+  },
+  "powertrain": {
+    "drivetrain": "awd",
+    "system_power_kw": 345,
+    "system_torque_nm": 645,
+    "motors": [
+      {
+        "position": "rear",
+        "type": "eesm",
+        "power_kw": 240,
+        "torque_nm": 435
+      },
+      {
+        "position": "front",
+        "type": "asm",
+        "power_kw": 123,
+        "torque_nm": 255
+      }
+    ]
+  },
+  "battery": {
+    "pack_capacity_kwh_gross": 113.4,
+    "pack_capacity_kwh_net": 108.7
+  },
+  "charge_ports": [
+    {
+      "kind": "combo",
+      "connector": "ccs2",
+      "location": {
+        "side": "right",
+        "position": "rear"
+      },
+      "notes": "European markets: CCS2 combo (Type 2 AC + CCS DC), rear right (ev-database.org; port location per official Canada release)."
+    },
+    {
+      "kind": "combo",
+      "connector": "nacs",
+      "location": {
+        "side": "right",
+        "position": "rear"
+      },
+      "notes": "North American markets: NACS (SAE J3400) standard (official Canada release; BMW Wallbox Plus with NACS connector); rear right; CCS1 (DC) and J1772 (AC) via adapters."
+    }
+  ],
+  "charging": {
+    "ac": {
+      "max_power_kw": 22,
+      "notes": "Europe: 11 kW standard / 22 kW optional onboard charger (ev-database.org; UK official confirms 22 kW optional). North America: 15.4 kW standard onboard charger (official Canada release). 0-100% approx 11 h 45 min at 11 kW; approx 6 h at 22 kW (ev-database.org)."
+    },
+    "dc": {
+      "max_power_kw": 400,
+      "architecture_voltage_class": "800v",
+      "notes": "Official: maximum 400 kW. 10-80% in 21 minutes (UK/Canada official; ev-database manufacturer table; average approx 230 kW). Ten minutes of charging adds up to 240 miles / 387 km (WLTP cycle, ISO 12906); North American estimate: 184 miles / 296 km (Canada release). Battery preconditioning supported."
+    },
+    "charging_time": {
+      "dc": [
+        {
+          "charger_power_kw": 400,
+          "from_soc_percent": 10,
+          "to_soc_percent": 80,
+          "time_min": 21,
+          "notes": "Official (UK release: '10 to 80 per cent charge achievable in 21 minutes'; Canada release: 'Charging from 10 to 80% takes 21 minutes'; ev-database manufacturer specification table)."
+        }
+      ]
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "wltp",
+        "range_km": 828,
+        "notes": "Official: up to 828 km (514 miles) (global release; UK table: 514 mi). The bmw.co.uk configurator shows a 421-514 mile spread reflecting equipment variants."
+      },
+      {
+        "cycle": "other",
+        "range_km": 689,
+        "notes": "North American estimated range: up to 428 miles (689 km) per Electrek/BimmerFile citing BMW US; the test cycle is not stated at draft time. BMW Canada official release: estimated up to 680 km (422 mi). EPA ratings not yet published at draft time."
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 4.9,
+    "acceleration_0_60_mph_s": 4.7,
+    "top_speed_kmh": 210
+  },
+  "pricing": {
+    "msrp": [
+      {
+        "currency": "EUR",
+        "amount": 75900,
+        "country": "DE",
+        "year": 2027,
+        "notes": "Base price (ev-database.org MY27 page; corroborated by press reports)."
+      },
+      {
+        "currency": "GBP",
+        "amount": 66075,
+        "country": "GB",
+        "year": 2027,
+        "notes": "On-the-road price (UK official release)."
+      },
+      {
+        "currency": "USD",
+        "amount": 66200,
+        "country": "US",
+        "year": 2027,
+        "notes": "MSRP announced at the premiere; excludes the mandatory $1,450 destination and handling fee (Electrek citing BMW US). Edmunds lists 'from $67,550' - discrepancy noted."
+      },
+      {
+        "currency": "AUD",
+        "amount": 119900,
+        "country": "AU",
+        "year": 2027,
+        "notes": "Before on-road costs (whichcar.com.au; thesupercarblog corroborates)."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "THE NEW BMW iX4 (Global press release)",
+      "publisher": "BMW Group",
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-ix4/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. 50 xDrive: 345 kW / 469 hp, 645 Nm (475 lb-ft), 0-100 km/h in 4.9 s, top speed 210 km/h (130 mph), usable energy content 108.7 kWh, maximum charging rate 400 kW, range up to 828 km (514 miles), ten minutes of charging adds 387 km (240 miles); EnVKV consumption range 19.0-15.7 kWh/100 km (official range, omitted from the single-value efficiency field); Gen6 eDrive with cylindrical cells, 800V technology, bidirectional charging."
+    },
+    {
+      "type": "oem",
+      "title": "THE FIRST-EVER BMW iX4 (UK press release)",
+      "publisher": "BMW Group / BMW (UK)",
+      "url": "https://newsroom.bmwgroup.com/emea/the-first-ever-bmw-ix4/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. UK table: 50 xDrive M Sport 469 hp, 645 Nm, 0-62 mph 4.9 s, 130 mph, up to 514 mi WLTP, GBP 66,075; 108.7 kWh usable battery; 10-80% in 21 minutes at a 400 kW DC station; 240 miles added in ten minutes; 22 kW AC optional; deliveries from March 6, 2027."
+    },
+    {
+      "type": "oem",
+      "title": "THE NEW BMW iX4 (Canada / North America press release)",
+      "publisher": "BMW Group / BMW of North America",
+      "url": "https://newsroom.bmwgroup.com/americas/en-ca/the-new-bmw-ix4",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. 50 xDrive North America: 463 hp / 476 lb-ft (the 645 Nm official figure equals 475.7 lb-ft - the 475/476 difference is rounding), 4.9 s to 100 km/h, top speed 210 km/h, usable energy content 112.2 kWh (same Gen6 pack as Europe's 108.7 kWh - market difference), maximum charging 400 kW, estimated range up to 680 km, 296 km added in ten minutes, 10-80% in 21 minutes, AC up to 15.4 kW standard; rear EESM 322 hp / 321 lb-ft (= 240 kW / 435 Nm converted), front ASM 165 hp / 188 lb-ft (= 123 kW / 255 Nm converted); charging port right side rear; North American launch March 2027."
+    },
+    {
+      "type": "oem",
+      "title": "BMW iX4 SUV (NA7): Technische Daten (Germany)",
+      "publisher": "BMW",
+      "url": "https://www.bmw.de/de/neufahrzeuge/x/suv/bmw-ix4-technische-daten.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Dimensions and NA7 platform designation (model level). Direct fetch timed out at draft time; figures from indexed page content."
+    },
+    {
+      "type": "oem",
+      "title": "BMW iX4 SUV: Model overview, features, and specs (United States)",
+      "publisher": "BMW of North America",
+      "url": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix4.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Official US model page exists ('With up to 400 kW ...'); direct fetch timed out at draft time. The M-series page snippet states the iX4 M60 xDrive is 'Available to order in early 2027'."
+    },
+    {
+      "type": "oem",
+      "title": "BIDIRECTIONAL CHARGING FOR NEW BMW MODELS (BMW Group / E.ON V2G)",
+      "publisher": "BMW Group",
+      "url": "https://newsroom.bmwgroup.com/global/bidirectional-charging-for-new-bmw-models-eon-and-the-bmw-group-are-expanding-their-vehicle-to-grid-v2g-offering/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (November 18, 2026). The V2G offering explicitly includes the BMW iX4 (Germany; Wallbox Professional + E.ON V2G tariff)."
+    },
+    {
+      "type": "oem",
+      "title": "SERIES PRODUCTION OF THE BMW iX4 GETS UNDERWAY",
+      "publisher": "BMW Group",
+      "url": "https://newsroom.bmwgroup.com/global/series-production-of-the-bmw-ix4-gets-underway/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed snippet (November 20, 2026): series production began early November 2026 at Plant Debrecen."
+    },
+    {
+      "type": "press",
+      "title": "BMW's new iX4 has 428 miles of range, but it starts at north of $66,000",
+      "publisher": "Electrek",
+      "url": "https://electrek.co/2026/10/08/bmws-new-ix4-428-miles-range-66000-price-tag",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. US: 50 xDrive from $66,200 excluding the $1,495 destination fee, on sale March 2027; estimated range up to 428 miles (689 km); 0-60 mph in 4.7 seconds per Electrek citing BMW (press-flagged; the figure was not found in the fetched official releases). Known Electrek errors (official figures used in the record): 'combined 468 hp' (official 463 SAE hp / 469 PS = 345 kW), 'charging from 10% to 21% takes 21 minutes' (official: 10 to 80 percent), height 63.3 in / 1608 mm (official 1595 mm), M60 '0 to 60 mph 3.9 seconds' (conflation: official US 0-60 is 3.7 s estimated; 0-100 is 3.9 s)."
+    },
+    {
+      "type": "press",
+      "title": "2027 BMW iX4 Prices, Reviews, and Pictures",
+      "publisher": "Edmunds",
+      "url": "https://www.edmunds.com/bmw/ix4/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed content: 'Arriving in March and priced from $67,550 to start' - discrepancy with $66,200 + $1,495 destination noted in the pricing notes. Read via indexed content at draft time."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX4 50 xDrive (MY27)",
+      "publisher": "ev-database.org",
+      "url": "https://ev-database.org/de/pkw/3827/BMW-iX4-50-xDrive",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full page fetched 2026-12-14. Germany base price EUR 75,900, orderable since October 2026; gross battery 113.4 kWh (single source - included with press flag; official UK/CA releases state net 108.7 kWh EU / 112.2 kWh North America); AC 11 kW standard / 22 kW optional; V2L 3.7 kW AC, V2H/V2G 11 kW DC; DC 400 kW with 10-80% 21 min (manufacturer table); Plug and Charge ISO 15118-2/-20 + Autocharge; heat pump standard; 5 seats; towing unbraked 750 kg. Single-source values documented but not in the record: NMC cathode, 699 V nominal, warranty 8 years/160,000 km, turning circle 12.1 m."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX4 coupe SUV is revealed with up to 828km of range, Australian pricing",
+      "publisher": "whichcar.com.au",
+      "url": "https://www.whichcar.com.au/news/bmw-ix4-coupe-suv-specs-pricing-australia-features-range",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed content: Australia AUD 119,900 for the 50 xDrive (before on-road costs); thesupercarblog corroborates."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX4 rolls off production line alongside iX3 in Debrecen",
+      "publisher": "electrive.com",
+      "url": "https://electrive.com/2026/11/23/bmw-ix4-rolls-off-production-line-alongside-ix3-in-debrecen",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. March 2027 launch, two variants at launch, EUR 70,900 entry price, production context. Table errors documented in the year-base source notes."
+    }
+  ]
+}
