@@ -56,8 +56,9 @@
     ]
   },
   "performance": {
-    "acceleration_0_100_kmh_s": 3.9,
-    "acceleration_0_60_mph_s": 3.6
+    "acceleration_0_100_kmh_s": 3.7,
+    "acceleration_0_60_mph_s": 3.6,
+    "top_speed_kmh": 225
   },
   "weights": {
     "curb_weight_kg": 2268
@@ -92,7 +93,7 @@
       "publisher": "BMW",
       "url": "https://www.bmw.ie/en/all-models/m-series/i4-m50/bmw-i4-m60-xdrive-gran-coupe-technical-data.html",
       "accessed_at": "2026-12-14T00:00:00Z",
-      "notes": "WLTP electric range 502–545 km; combined WLTP consumption 18.4–16.8 kWh/100 km. Page fetch timed out at draft time; figures taken from indexed page content."
+      "notes": "WLTP electric range 502–545 km; combined WLTP consumption 18.4–16.8 kWh/100 km; acceleration 0–100 km/h 3.7 s (1-foot rollout 3.4 s). Page fetch timed out at draft time; figures taken from indexed page content."
     },
     {
       "type": "oem",
@@ -108,7 +109,7 @@
       "publisher": "BMW",
       "url": "https://www.bmw-me.com/en/all-models/m-series/bmw-i4-m60/bmw-i4-m60-xdrive-gran-coupe.html",
       "accessed_at": "2026-12-14T00:00:00Z",
-      "notes": "0–100 km/h in 3.9 s. Middle East market output listed as 400 kW (market-specific); EU/US output 442 kW."
+      "notes": "Middle East market page lists 400 kW (market-specific output) and 0–100 km/h 3.9 s for that market's configuration. The EU/US record uses 442 kW / 3.7 s per the EU/US OEM pages (UK/IE/MT/SG and BMW M page)."
     },
     {
       "type": "press",
@@ -133,6 +134,22 @@
       "url": "https://bmwblog.com/2025/05/28/bmw-i4-m60-official-nearly-600-horsepower",
       "accessed_at": "2026-12-14T00:00:00Z",
       "notes": "Germany price from €72,900; production for the European market from July 2025."
+    },
+    {
+      "type": "oem",
+      "title": "BMW i4 M60 xDrive (model overview, Singapore)",
+      "publisher": "BMW",
+      "url": "https://www.bmw.com.sg/en/all-models/m-series/bmw-i4-m60/bmw-i4-m60.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "442 kW (601 hp); 0–100 km/h 3.7 s; Vmax 225 km/h."
+    },
+    {
+      "type": "oem",
+      "title": "BMW i4 M60 xDrive Gran Coupé – technical data (BMW M page)",
+      "publisher": "BMW",
+      "url": "https://bmw-m.com/en/all-models/overview-m-and-m-performance/bmw-i4-m60-xdrive/2025/bmw-i4-m60-xdrive.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Cross-check: max output 442 kW (601 hp); 0–100 km/h in 3.7 s."
     }
   ]
 }
