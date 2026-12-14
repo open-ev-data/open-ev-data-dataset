@@ -1,0 +1,276 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "make": {
+    "slug": "bmw",
+    "name": "BMW"
+  },
+  "model": {
+    "slug": "ix4",
+    "name": "iX4"
+  },
+  "vehicle_type": "suv",
+  "year": 2027,
+  "trim": {
+    "slug": "40xdrive",
+    "name": "40 xDrive"
+  },
+  "markets": [
+    "DE",
+    "GB",
+    "FR",
+    "IE",
+    "AU"
+  ],
+  "availability": {
+    "status": "announced",
+    "start_year": 2027,
+    "notes": "World premiere October 8, 2026. Orders opened October 2026 (Germany). Series production began early November 2026 at BMW Group Plant Debrecen, Hungary (official BMW Group newsroom, November 20, 2026; second Neue Klasse model produced there after the iX3). Market launch March 2027 (global release); UK first customer deliveries from March 6, 2027 (UK release). The 40 xDrive is not listed for the North American launch (the Canada release names the 50 xDrive as the North American launch model); Australia: from 2027 (whichcar.com.au)."
+  },
+  "powertrain": {
+    "drivetrain": "awd",
+    "system_power_kw": 275,
+    "system_torque_nm": 520,
+    "motors": [
+      {
+        "position": "front",
+        "type": "asm",
+        "power_kw": 123,
+        "torque_nm": 255
+      }
+    ]
+  },
+  "battery": {
+    "chemistry": "li-ion",
+    "pack_capacity_kwh_net": 82.6,
+    "heat_pump": true,
+    "preconditioning": {
+      "supported": true,
+      "modes": [
+        "manual",
+        "route_planner",
+        "auto_on_dc"
+      ],
+      "notes": "Official Canada release: manual preconditioning via Central Display or My BMW App; automatic when navigating to a DC charging station in BMW Maps. Battery preparation raises the charging rate immediately after connection."
+    }
+  },
+  "charge_ports": [
+    {
+      "kind": "combo",
+      "connector": "ccs2",
+      "location": {
+        "side": "right",
+        "position": "rear"
+      },
+      "notes": "European markets: CCS2 combo (Type 2 AC + CCS DC), rear right (ev-database.org; port location 'right side ... at the rear' per official Canada release). The 40 xDrive is not listed for North America; the NACS port applies to 50 xDrive and M60 xDrive records."
+    }
+  ],
+  "charging": {
+    "ac": {
+      "max_power_kw": 22,
+      "notes": "22 kW AC charging available as an option (UK official release). The standard onboard charger is not individually published for the 40 xDrive (ev-database.org lists an 11 kW standard onboard charger for the 50 xDrive). 0-100% approx 11 h 45 min at 11 kW; approx 6 h at 22 kW (ev-database.org)."
+    },
+    "dc": {
+      "max_power_kw": 300,
+      "architecture_voltage_class": "800v",
+      "notes": "Official (UK release): maximum 300 kW; ten minutes of charging adds up to 187 miles of range (WLTP cycle, ISO 12906). The 10-80% time is not officially published for the 40 xDrive (electrive claims 21 min for all trims - not included as official-only data)."
+    }
+  },
+  "v2x": {
+    "v2l": {
+      "supported": true,
+      "max_power_kw": 3.7,
+      "notes": "Official: the Canada release lists bidirectional charging with optional Vehicle-to-Load and Vehicle-to-Home adapters for the BMW Multifunction Charger; the UK release states all derivatives are prepared for bidirectional charging. Output 3.7 kW AC via a Type 2 adapter per ev-database.org (press)."
+    },
+    "v2h": {
+      "supported": true,
+      "max_power_kw": 11,
+      "notes": "Official: Vehicle-to-Home listed in the Canada release (via optional adapter). Output 11 kW DC per ev-database.org (press)."
+    },
+    "v2g": {
+      "supported": true,
+      "max_power_kw": 11,
+      "notes": "Official: the BMW Group / E.ON Vehicle-to-Grid offering (newsroom release November 18, 2026) explicitly includes the BMW iX4 (Germany; BMW Wallbox Professional plus E.ON V2G tariff; bonus up to 720 EUR per year; feed-in compensation 42 cents per kWh). Output 11 kW DC per ev-database.org (press)."
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "wltp",
+        "range_km": 638,
+        "notes": "Official: up to 638 km (396 miles) (global release; UK table: 396 mi)."
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 5.6,
+    "top_speed_kmh": 200
+  },
+  "capacity": {
+    "cargo_l": 490,
+    "cargo_max_l": 1600,
+    "frunk_l": 58,
+    "towing_braked_kg": 2000,
+    "towing_unbraked_kg": 750
+  },
+  "wheels_tires": {
+    "standard_wheel_size_in": 20,
+    "optional_wheel_sizes_in": [
+      21,
+      22
+    ],
+    "notes": "M Sport package standard with 20-inch M light-alloy wheels; further designs from 20 to 22 inches as options (official Canada release; UK release)."
+  },
+  "software": {
+    "os": "BMW Operating System X",
+    "ota_supported": true,
+    "notes": "BMW Panoramic iDrive with BMW Operating System X; AOSP-based software-defined vehicle architecture; 17.9-inch Central Display; BMW Panoramic Vision across the lower windshield; over-the-air updates (official Canada release)."
+  },
+  "pricing": {
+    "msrp": [
+      {
+        "currency": "EUR",
+        "amount": 70900,
+        "country": "DE",
+        "year": 2027,
+        "notes": "Entry price (electrive full article; corroborated by press reports). Orders opened October 2026."
+      },
+      {
+        "currency": "GBP",
+        "amount": 60170,
+        "country": "GB",
+        "year": 2027,
+        "notes": "On-the-road price (UK official release)."
+      },
+      {
+        "currency": "AUD",
+        "amount": 103900,
+        "country": "AU",
+        "year": 2027,
+        "notes": "Before on-road costs (whichcar.com.au; thesupercarblog corroborates)."
+      }
+    ]
+  },
+  "links": {
+    "manufacturer_url": "https://www.bmw.de/de/neufahrzeuge/x/suv/bmw-ix4.html"
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "THE NEW BMW iX4 (Global press release)",
+      "publisher": "BMW Group",
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-ix4/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. All three trims: outputs, torques, 0-100 times, WLTP ranges; 40 xDrive 275 kW / 374 hp, 520 Nm (383 lb-ft), 5.6 s, up to 638 km (396 mi); EnVKV consumption ranges (40: 19.1-15.9; 50: 19.0-15.7; M60: 20.2-17.1 kWh/100 km - official ranges, omitted from the efficiency field because the schema takes a single value); market launch March 2027; M60 orders from January 2027; 800V technology; up to 400 kW DC; bidirectional charging; Gen6 cylindrical cells; M60 figures provisional per footnotes 1/4."
+    },
+    {
+      "type": "oem",
+      "title": "THE FIRST-EVER BMW iX4 (UK press release)",
+      "publisher": "BMW Group / BMW (UK)",
+      "url": "https://newsroom.bmwgroup.com/emea/the-first-ever-bmw-ix4/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. Official trim table (40 xDrive: 374 hp, 520 Nm, 5.6 s, 124 mph, 396 mi, GBP 60,170; 50 xDrive: 469 hp, 645 Nm, 4.9 s, 130 mph, 514 mi, GBP 66,075; M60 xDrive: 612 hp, 875 Nm, 3.9 s, 149 mph, 483 mi, price to be announced); 40 xDrive: 82.6 kWh usable, 300 kW DC max, 187 miles in ten minutes; 50 xDrive: 10-80% in 21 minutes; M60: 224 miles in ten minutes, 22 kW AC standard; 22 kW AC optional for 40/50; cargo 490/1,600 L plus 58 L frunk; drag coefficient 0.23; towing up to 2,000 kg with optional towbar; UK deliveries from March 6, 2027; EESM rear + ASM front on all variants; all derivatives prepared for bidirectional charging."
+    },
+    {
+      "type": "oem",
+      "title": "THE NEW BMW iX4 (Canada / North America press release)",
+      "publisher": "BMW Group / BMW of North America",
+      "url": "https://newsroom.bmwgroup.com/americas/en-ca/the-new-bmw-ix4",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (the americas release URL resolves to this Canada version). 50 xDrive: 463 hp / 476 lb-ft, 4.9 s, 210 km/h, 112.2 kWh usable, 400 kW DC, estimated range up to 680 km, 296 km added in ten minutes, 10-80% in 21 minutes, AC 15.4 kW standard; M60 xDrive: 603 hp / 645 lb-ft, 3.9 s estimated, 240 km/h; motors: rear EESM (50 xDrive: 322 hp / 321 lb-ft; M60: new Gen6 EESM variant with 420 A inverter, new stator, longer ratio, higher rotor speed), front ASM on every variant: 165 hp / 188 lb-ft; cells 46 x 95 mm lithium-ion (+20% volumetric energy density vs Gen5 prismatic), cell-to-pack, pack-to-open-body; charging port right side rear; MFC with optional V2L/V2H adapters; Wallbox Plus 15.4 kW with NACS; Plug and Charge ISO 15118-2 Multi Contract; preconditioning manual + automatic via navigation; towing up to 2,000 kg with optional hitch; Highway Assistant up to 130 km/h; wheels 20/21/22 inch; North American launch March 2027 as the 50 xDrive, M60 later in 2027."
+    },
+    {
+      "type": "oem",
+      "title": "BMW iX4 SUV (NA7): Technische Daten, Masse und Motoren (Germany)",
+      "publisher": "BMW",
+      "url": "https://www.bmw.de/de/neufahrzeuge/x/suv/bmw-ix4-technische-daten.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Dimensions 4,782 / 1,895 / 2,093 (with mirrors) / 1,595 mm, wheelbase 2,897 mm; platform designation NA7 ('BMW iX4 SUV (NA7)'). Direct fetch timed out at draft time; figures from indexed page content."
+    },
+    {
+      "type": "oem",
+      "title": "BMW iX4 (NA7): Range, Configurator and Prices (United Kingdom)",
+      "publisher": "BMW",
+      "url": "https://www.bmw.co.uk/en/all-models/x-models/suv/bmw-ix4.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Official UK model page; configurator shows a 421-514 mile spread (equipment-dependent). Read via indexed content at draft time."
+    },
+    {
+      "type": "oem",
+      "title": "BIDIRECTIONAL CHARGING FOR NEW BMW MODELS (BMW Group / E.ON V2G)",
+      "publisher": "BMW Group",
+      "url": "https://newsroom.bmwgroup.com/global/bidirectional-charging-for-new-bmw-models-eon-and-the-bmw-group-are-expanding-their-vehicle-to-grid-v2g-offering/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (November 18, 2026). The V2G offering of BMW Group and E.ON is now also available for the Gen6 models BMW i3, BMW iX4 and BMW iX5 (Germany; Wallbox Professional + E.ON V2G tariff; bonus up to 720 EUR per year; feed-in compensation 42 cents per kWh)."
+    },
+    {
+      "type": "oem",
+      "title": "SERIES PRODUCTION OF THE BMW iX4 GETS UNDERWAY",
+      "publisher": "BMW Group",
+      "url": "https://newsroom.bmwgroup.com/global/series-production-of-the-bmw-ix4-gets-underway/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed snippet (November 20, 2026): series production of the iX4 began in early November 2026 at Plant Debrecen; the second Neue Klasse model produced there after the iX3."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX4 rolls off production line alongside iX3 in Debrecen",
+      "publisher": "electrive.com",
+      "url": "https://electrive.com/2026/11/23/bmw-ix4-rolls-off-production-line-alongside-ix3-in-debrecen",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (November 23, 2026). Production start, entry price EUR 70,900, March 2027 launch with two variants, Debrecen context. Known electrive table errors (official figures used instead): 40 xDrive top speed listed as 210 km/h (official: 200 km/h / 124 mph per UK table and press kit), battery '108 kWh' (official 108.7), column header '60 xDrive' (M60 typo), and a claim of 21 min 10-80% for all trims (only the 50 xDrive figure is official)."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX4 electric: up to 828 km, versions and release date",
+      "publisher": "drive-turismo.com",
+      "url": "https://drive-turismo.com/en/blog/bmw-ix4-electrique-suv-coupe-800-km-autonomie/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed content: France from EUR 73,950; March 2027; three versions 374-612 hp. France market presence; the from-price is attributed to the entry trim (40 xDrive) by inference - not confirmed per trim officially."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX4 (2027) Specs, Price and Range",
+      "publisher": "BevDriver",
+      "url": "https://bevdriver.com/ev-database/bmw-ix4-2027",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed content: price bands Ireland EUR 76k-83k, Germany EUR 71k-76k, UK GBP 60k-66k. Ireland market presence (band, not exact per-trim price)."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX4 coupe SUV is revealed with up to 828km of range, Australian pricing",
+      "publisher": "whichcar.com.au",
+      "url": "https://www.whichcar.com.au/news/bmw-ix4-coupe-suv-specs-pricing-australia-features-range",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed content: Australia from AUD 103,900 (40 xDrive) rising to AUD 119,900 (50 xDrive); M60 xDrive later in 2027. Australia market presence."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX4 50 xDrive (MY27)",
+      "publisher": "ev-database.org",
+      "url": "https://ev-database.org/de/pkw/3827/BMW-iX4-50-xDrive",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full page fetched 2026-12-14 (50 xDrive MY27). Germany base price EUR 75,900, orderable since October 2026; heat pump standard (model line); V2L 3.7 kW AC (Type 2 adapter), V2H 11 kW DC, V2G 11 kW DC; AC 11 kW standard / 22 kW optional onboard charger with 0-100% times; DC 400 kW, 10-80% 21 min (manufacturer table), average approx 230 kW; Plug and Charge ISO 15118-2/-20 + Autocharge; preconditioning yes / automatic via navigation; CCS2 Type 2 rear right; towing unbraked 750 kg; 5 seats. Also lists (single-source, documented but NOT included in the record): gross 113.4 kWh (included in the 50 xDrive record with press flag), NMC cathode, 699 V nominal voltage, warranty 8 years / 160,000 km, turning circle 12.1 m, real-range estimate 660 km at 210 Wh/km."
+    },
+    {
+      "type": "community",
+      "title": "BMW iX4",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/BMW_iX4",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed content: dimensions 4,782 / 1,895 / 1,595 / 2,897 mm cross-check; weights 40 xDrive 2,260 / 2,705 kg and 50 xDrive 2,380 / 2,825 kg. Weights are documented in the PR description but not included in the records because the M60 weight is not reliably published and variant merges cannot remove inherited scalar keys."
+    },
+    {
+      "type": "press",
+      "title": "2027 (NA7) BMW iX4 40 xDrive - Technische Daten und Leistung",
+      "publisher": "encycarpedia.com",
+      "url": "https://encycarpedia.com/de/bmw/27-ix4-40-xdrive-suv",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Indexed content: 40 xDrive gross vehicle weight 2,705 kg; towing 750-2,000 kg (corroborates towing_unbraked_kg 750 in the record); dimensions cross-check. Read via indexed content at draft time."
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-12-14T00:00:00Z",
+    "data_quality": "partially_verified",
+    "internal_notes": "Draft prepared 2026-12-14 for upstream contribution. Year base is the 40 xDrive because LCD variant merges deep-merge objects, override scalars and replace arrays: a variant cannot delete inherited scalar keys, so the base trim must not carry values that other trims lack (gross capacity, 0-60 mph, weights, North American data). Market differences documented in source notes (50 xDrive: net 108.7 kWh EU / 112.2 kWh North America - same Gen6 pack per UK/CA releases; AC 11 kW standard EU / 15.4 kW standard North America; ports CCS2 EU / NACS North America). M60 performance and range figures are provisional per official footnotes. Cells are 46 x 95 mm (4695) - NOT the taller 46120 cells of the iX5. Known secondary-source errors documented in source notes (electrive 40 xDrive top speed; Electrek hp/charging/height/M60 confusion; Edmunds price). Weights omitted from all records: 40 xDrive 2,260/2,705 kg and 50 xDrive 2,380/2,825 kg are multi-source but the M60 weight is not reliably published (single small aggregator, uncorroborated); values documented in the PR description. Single-source ev-database values (warranty 8 years/160,000 km, 699 V nominal, NMC cathode, turning circle 12.1 m) documented in PR but not in records. FR/IE market attribution to the 40 xDrive is inferred from press from-prices; official per-market launch lists were not retrievable."
+  }
+}
