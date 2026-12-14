@@ -1,0 +1,138 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "variant": {
+    "slug": "m60",
+    "name": "M60 xDrive",
+    "kind": "performance_package",
+    "notes": "Range-topper of the i4 Gran Coupé; replaces the M50. Production from July 2025 (announced May 2025). US model year 2026; US/Canada run-out after MY2026 per review source."
+  },
+  "markets": ["IE", "GB", "US", "CA", "AE", "HK"],
+  "availability": {
+    "status": "production",
+    "start_year": 2025
+  },
+  "powertrain": {
+    "drivetrain": "awd",
+    "system_power_kw": 442,
+    "system_torque_nm": 795
+  },
+  "battery": {
+    "pack_capacity_kwh_gross": 83.9
+  },
+  "charging": {
+    "dc": {
+      "max_power_kw": 205,
+      "architecture_voltage_class": "400v",
+      "notes": "400 V class per the CLAR platform (same as the i4 M50 record); not separately published for M60."
+    },
+    "charging_time": {
+      "dc": [
+        {
+          "charger_power_kw": 150,
+          "from_soc_percent": 20,
+          "to_soc_percent": 80,
+          "time_min": 20,
+          "conditions": {
+            "charger_power_kw": 150
+          },
+          "notes": "Observed in a US road-trip review (20→80 % in ~20 min at up to 150 kW peak); BMW states up to 205 kW peak acceptance."
+        }
+      ]
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "wltp",
+        "range_km": 545,
+        "notes": "WLTP span 502–545 km depending on configuration/wheels per BMW IE technical data; 545 km is the upper bound."
+      },
+      {
+        "cycle": "epa",
+        "range_km": 447,
+        "notes": "EPA-estimated 278 mi on 19-inch wheels (GreenCars review); 278 mi ≈ 447 km."
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 3.9,
+    "acceleration_0_60_mph_s": 3.6
+  },
+  "weights": {
+    "curb_weight_kg": 2268
+  },
+  "pricing": {
+    "msrp": [
+      {
+        "currency": "USD",
+        "amount": 72050,
+        "country": "US",
+        "year": 2026,
+        "notes": "Including destination fee (GreenCars review)."
+      },
+      {
+        "currency": "EUR",
+        "amount": 72900,
+        "country": "DE",
+        "year": 2025
+      }
+    ]
+  },
+  "links": {
+    "manufacturer_url": "https://www.bmw.co.uk/en/all-models/m-models/bmw-i4-m60/bmw-i4-m60.html"
+  },
+  "metadata": {
+    "data_quality": "partially_verified"
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "BMW i4 M60 xDrive Gran Coupé – technical data (Ireland)",
+      "publisher": "BMW",
+      "url": "https://www.bmw.ie/en/all-models/m-series/i4-m50/bmw-i4-m60-xdrive-gran-coupe-technical-data.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "WLTP electric range 502–545 km; combined WLTP consumption 18.4–16.8 kWh/100 km. Page fetch timed out at draft time; figures taken from indexed page content."
+    },
+    {
+      "type": "oem",
+      "title": "BMW i4 M60 xDrive Gran Coupé (United Kingdom model page)",
+      "publisher": "BMW",
+      "url": "https://www.bmw.co.uk/en/all-models/m-models/bmw-i4-m60/bmw-i4-m60.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Up to 442 kW (601 hp). Page fetch timed out at draft time; figure taken from the indexed page content."
+    },
+    {
+      "type": "oem",
+      "title": "BMW i4 M60 xDrive Gran Coupé (Middle East model page)",
+      "publisher": "BMW",
+      "url": "https://www.bmw-me.com/en/all-models/m-series/bmw-i4-m60/bmw-i4-m60-xdrive-gran-coupe.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "0–100 km/h in 3.9 s. Middle East market output listed as 400 kW (market-specific); EU/US output 442 kW."
+    },
+    {
+      "type": "press",
+      "title": "2026 BMW i4 M60 xDrive Review: Your Almost-Wagon Road Trip Champ",
+      "publisher": "GreenCars",
+      "url": "https://www.greencars.com/expert-insights/2026-bmw-i4-m60-xdrive-review-your-almost-wagon-road-trip-champ",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "593 hp / 586 lb-ft; EPA 278 mi (19-inch); 0–60 mph 3.6 s (Sport Boost); 83.9 kWh battery; ~20 min 20→80 % at up to 150 kW observed, up to 205 kW stated; curb weight ~5,000 lb; MSRP $72,050 incl. destination; US/Canada run-out after MY2026."
+    },
+    {
+      "type": "press",
+      "title": "BMW i4 M60 xDrive (2025–2026) price and specifications",
+      "publisher": "ev-database.org",
+      "url": "https://ev-database.org/car/3207/BMW-i4-M60-xDrive",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Battery nominal capacity 83.9 kWh."
+    },
+    {
+      "type": "press",
+      "title": "BMW i4 M60 Goes Official With Nearly 600 Horsepower",
+      "publisher": "BMWBLOG",
+      "url": "https://bmwblog.com/2025/05/28/bmw-i4-m60-official-nearly-600-horsepower",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Germany price from €72,900; production for the European market from July 2025."
+    }
+  ]
+}
