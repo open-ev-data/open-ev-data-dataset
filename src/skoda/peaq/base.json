@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schema.json",
+  "schema_version": "1.0.0",
+  "make": {
+    "slug": "skoda",
+    "name": "Škoda"
+  },
+  "model": {
+    "slug": "peaq",
+    "name": "Peaq"
+  },
+  "vehicle_type": "suv",
+  "body": {
+    "style": "suv",
+    "doors": 5,
+    "seats": 7,
+    "platform": "VW MEB+",
+    "drag_coefficient_cd": 0.249
+  },
+  "dimensions": {
+    "length_mm": 4874,
+    "width_mm": 1867,
+    "height_mm": 1664,
+    "wheelbase_mm": 2965
+  }
+}

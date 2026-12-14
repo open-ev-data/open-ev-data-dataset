@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "year": 2026,
+  "trim": {
+    "slug": "55",
+    "name": "55"
+  },
+  "powertrain": {
+    "drivetrain": "fwd",
+    "system_power_kw": 155,
+    "system_torque_nm": 290,
+    "motors": [
+      {
+        "position": "front",
+        "type": "pmsm",
+        "power_kw": 155,
+        "torque_nm": 290
+      }
+    ]
+  },
+  "battery": {
+    "chemistry": "nmc",
+    "pack_capacity_kwh_gross": 55,
+    "pack_capacity_kwh_net": 52
+  },
+  "charging": {
+    "ac": {
+      "max_power_kw": 11,
+      "notes": "Onboard charger max 11 kW (ev-database.org: 3-phase 16A 11 kW; a 22 kW point is limited to 11 kW). 0-100% at 11 kW: 5 h 45 min (ev-database.org, Epiq 55)."
+    },
+    "dc": {
+      "max_power_kw": 105,
+      "architecture_voltage_class": "400v",
+      "notes": "Epiq 55: maximum 105 kW DC, 10-80% in 24 min (Škoda press kit 14 September 2026; Škoda technical data 105 kW/24 min; ev-database.org max 105 kW, average 95 kW over 10-80%). 400 V architecture (ev-database.org)."
+    },
+    "charging_time": {
+      "dc": [
+        {
+          "charger_power_kw": 105,
+          "from_soc_percent": 10,
+          "to_soc_percent": 80,
+          "time_min": 24,
+          "notes": "Epiq 55 (Škoda press kit; ev-database.org claimed specification 105 kW / 10-80% / 24 min)."
+        }
+      ],
+      "ac": [
+        {
+          "power_kw": 11,
+          "from_soc_percent": 0,
+          "to_soc_percent": 100,
+          "time_min": 345,
+          "notes": "0-100% at 11 kW: 5 h 45 min = 345 min (ev-database.org, Epiq 55)."
+        }
+      ]
+    },
+    "protocols": {
+      "dc": ["iso_15118_2"],
+      "plug_and_charge": true,
+      "notes": "Plug & Charge supported, ISO 15118-2; battery preconditioning supported incl. automatic via navigation (ev-database.org)."
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "wltp",
+        "range_km": 440,
+        "notes": "Epiq 55: up to 440 km (Škoda press kit). ev-database.org WLTP: 441 km (TEL) / 429 km (TEH)."
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 7.1,
+    "top_speed_kmh": 160
+  },
+  "weights": {
+    "curb_weight_kg": 1618,
+    "gross_vehicle_weight_kg": 2080,
+    "max_payload_kg": 537,
+    "roof_load_kg": 75
+  },
+  "capacity": {
+    "cargo_l": 475,
+    "cargo_max_l": 1345,
+    "frunk_l": 25,
+    "towing_braked_kg": 1200,
+    "towing_unbraked_kg": 750,
+    "towing_vertical_load_kg": 75
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "Škoda Epiq Press Kit 2 – Battery and powertrain variants",
+      "publisher": "Škoda Auto",
+      "url": "https://www.skoda-storyboard.com/en/press-kits/skoda-epiq-press-kit-2/battery-and-powertrain-variants-front-wheel-drive-architectureand-efficient-electric-performance/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (14 September 2026). Epiq 55: larger battery 55 kWh gross / 52 kWh net NMC, 155 kW / 290 Nm, range up to 440 km, 10-80% DC in 24 min. APP 290 permanent-magnet synchronous motor, front-wheel drive, top speed 160 km/h. Bidirectional charging (V2L/V2H)."
+    },
+    {
+      "type": "press",
+      "title": "Škoda Epiq 55 (MY27) (2026) price and specifications",
+      "publisher": "ev-database.org",
+      "url": "https://ev-database.org/car/3622/Skoda-Epiq-55",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full page fetched 2026-12-14. Nominal 56.0 kWh / useable 51.7 kWh NMC (press kit states 55/52 - small discrepancy, official press-kit figures used), 400 V, 208 cells not stated, warranty 8 years/160,000 km. DC max 105 kW (avg 95 kW), 10-80% 24 min; AC 11 kW, 0-100% 5 h 45 min; Plug & Charge ISO 15118-2; preconditioning auto via navigation; V2L 3.6 kW AC. 0-100 7.1 s; top speed 160 km/h; 155 kW (211 PS) / 290 Nm; WLTP 441 km (TEL) / 429 km (TEH). Unladen 1618 kg, GVW 2080 kg, payload 537 kg, roof load 75 kg; cargo 475/1345 L, frunk 25 L; towing braked 1200 kg / unbraked 750 kg / vertical 75 kg; 5 seats; heat pump optional. Prices: UK GBP 26,200, NL EUR 33,990, DE EUR 32,100."
+    },
+    {
+      "type": "oem",
+      "title": "Škoda Epiq technical data (TD_Skoda_Epiq_en)",
+      "publisher": "Škoda Auto",
+      "url": "https://cdn.skoda-storyboard.com/2026/08/TD_Skoda_Epiq_en_69592937.pdf",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "PDF could not be fetched directly (content type not supported); figures read via search-indexed content at draft time. Epiq 55 DC charging 10-80%: 105 kW / 24 min; AC 11 kW."
+    },
+    {
+      "type": "oem",
+      "title": "Škoda Epiq model page",
+      "publisher": "Škoda Auto",
+      "url": "https://www.skoda-auto.com/models/range/epiq",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Fetched 2026-12-14. Range more than 440 km; 10-80% in 24 min; boot 475 L, up to 1,345 L; bidirectional charging (V2L/V2H); First Edition delivered with the most powerful battery."
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-12-14T00:00:00Z",
+    "data_quality": "verified",
+    "internal_notes": "Draft prepared 2026-12-14. Variant of the Epiq (year base = Epiq 35 in epiq.json). The Epiq 55 uses the larger 55/52 kWh NMC battery (vs 38.5/37 LFP in the 35/40), higher output (155 kW / 290 Nm), longer range (up to 440 km) and faster DC charging (105 kW / 24 min); these are overridden here. Charge port, V2X, markets and availability are inherited from the year base. Battery gross/net per official press kit (55/52); ev-database.org lists 56.0/51.7 (small discrepancy noted)."
+  }
+}

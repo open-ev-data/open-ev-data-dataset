@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schema.json",
+  "schema_version": "1.0.0",
+  "make": {
+    "slug": "skoda",
+    "name": "Škoda"
+  },
+  "model": {
+    "slug": "epiq",
+    "name": "Epiq"
+  },
+  "vehicle_type": "suv",
+  "body": {
+    "style": "crossover",
+    "doors": 5,
+    "seats": 5,
+    "platform": "VW MEB+"
+  },
+  "dimensions": {
+    "length_mm": 4171,
+    "width_mm": 1798,
+    "width_with_mirrors_mm": 2000,
+    "height_mm": 1581,
+    "wheelbase_mm": 2601
+  }
+}

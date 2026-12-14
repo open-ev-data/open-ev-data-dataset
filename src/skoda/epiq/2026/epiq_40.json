@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "year": 2026,
+  "trim": {
+    "slug": "40",
+    "name": "40"
+  },
+  "powertrain": {
+    "drivetrain": "fwd",
+    "system_power_kw": 99,
+    "system_torque_nm": 267,
+    "motors": [
+      {
+        "position": "front",
+        "type": "pmsm",
+        "power_kw": 99,
+        "torque_nm": 267
+      }
+    ]
+  },
+  "charging": {
+    "ac": {
+      "max_power_kw": 11,
+      "notes": "Onboard charger max 11 kW (ev-database.org). 0-100% at 11 kW approx 4 h for the smaller battery (Škoda technical data)."
+    },
+    "dc": {
+      "max_power_kw": 90,
+      "notes": "Epiq 40: maximum 90 kW DC, 10-80% in 23 min (Škoda press kit 14 September 2026: 'Charging the Epiq 40 from 10% to 80% takes 23 minutes'; Škoda technical data: 90 kW/23 min)."
+    },
+    "charging_time": {
+      "dc": [
+        {
+          "charger_power_kw": 90,
+          "from_soc_percent": 10,
+          "to_soc_percent": 80,
+          "time_min": 23,
+          "notes": "Epiq 40 (Škoda press kit; Škoda technical data TD_Skoda_Epiq)."
+        }
+      ]
+    },
+    "protocols": {
+      "dc": ["iso_15118_2"],
+      "plug_and_charge": true,
+      "notes": "Plug & Charge supported, ISO 15118-2 (ev-database.org)."
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "wltp",
+        "range_km": 310,
+        "notes": "Epiq 40: around 310 km (Škoda press kit: 'a range of around 310 kilometres' for the Epiq 35 and 40, same 38.5 kWh battery as the Epiq 35)."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "Škoda Epiq Press Kit 2 – Battery and powertrain variants",
+      "publisher": "Škoda Auto",
+      "url": "https://www.skoda-storyboard.com/en/press-kits/skoda-epiq-press-kit-2/battery-and-powertrain-variants-front-wheel-drive-architectureand-efficient-electric-performance/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (14 September 2026). Epiq 40: 99 kW / 267 Nm, same 38.5 kWh gross / 37 kWh net LFP battery as the Epiq 35, range around 310 km, 10-80% DC in 23 min. APP 290 permanent-magnet synchronous motor, front-wheel drive, top speed 160 km/h."
+    },
+    {
+      "type": "oem",
+      "title": "Škoda Epiq technical data (TD_Skoda_Epiq_en)",
+      "publisher": "Škoda Auto",
+      "url": "https://cdn.skoda-storyboard.com/2026/08/TD_Skoda_Epiq_en_69592937.pdf",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "PDF could not be fetched directly (content type not supported); figures read via search-indexed content at draft time. Epiq 40 DC charging 10-80%: 90 kW / 23 min; AC 11 kW."
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-12-14T00:00:00Z",
+    "data_quality": "verified",
+    "internal_notes": "Draft prepared 2026-12-14. Variant of the Epiq (year base = Epiq 35 in epiq.json). The Epiq 40 shares the Epiq 35 battery (38.5/37 kWh LFP), torque (267 Nm), range (~310 km), top speed (160 km/h), charge port, V2X and cargo capacity, which are inherited from the year base via LCD merge; this file overrides the differing fields (output 99 kW, DC charging 90 kW / 23 min). Acceleration omitted (no multi-source figure)."
+  }
+}

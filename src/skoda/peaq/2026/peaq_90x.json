@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "year": 2026,
+  "trim": {
+    "slug": "90x",
+    "name": "90x"
+  },
+  "powertrain": {
+    "drivetrain": "awd",
+    "system_power_kw": 220,
+    "motors": [
+      {
+        "position": "rear",
+        "type": "pmsm"
+      },
+      {
+        "position": "front",
+        "type": "asm"
+      }
+    ]
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "wltp",
+        "range_km": 612,
+        "notes": "Peaq 90x: 612 km WLTP (evkx.net; auto-data.net 613 km). Škoda press kit: 'exceeds 610 kilometres'. vwgroup.se (launch, June 2026) stated over 596 km. evkx.net notes the rated range can be as low as 523 km with the highest-consumption configuration."
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 6.7,
+    "top_speed_kmh": 180
+  },
+  "weights": {
+    "curb_weight_kg": 2382,
+    "gross_vehicle_weight_kg": 2816,
+    "max_payload_kg": 434,
+    "roof_load_kg": 75
+  },
+  "capacity": {
+    "cargo_l": 935,
+    "cargo_max_l": 2150,
+    "frunk_l": 37,
+    "towing_braked_kg": 2000,
+    "towing_unbraked_kg": 750,
+    "towing_vertical_load_kg": 72
+  },
+  "pricing": {
+    "msrp": [
+      {
+        "currency": "SEK",
+        "amount": 694900,
+        "country": "SE",
+        "year": 2026,
+        "notes": "Peaq 90X Selection Explore Edition incl. towbar and metallic (vwgroup.se press release 23 June 2026). The 90X Sportline Explore Edition is 753,500 SEK. Sweden launch from week 43 (October) 2026."
+      },
+      {
+        "currency": "GBP",
+        "amount": 57230,
+        "country": "GB",
+        "year": 2026,
+        "notes": "United Kingdom starting price (evkx.net, updated October 2026)."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "Škoda Peaq Press Kit 2 – Battery and powertrain variants",
+      "publisher": "Škoda Auto",
+      "url": "https://www.skoda-storyboard.com/en/press-kits/skoda-peaq-press-kit-2/battery-and-powertrain-variants-the-longest-rangeof-any-skoda-electric-model/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (21 September 2026). Peaq 90x: all-wheel drive, 91 kWh battery (same as the 90), 220 kW, 0-100 6.7 s, top speed 180 km/h, range exceeds 610 km, 10-80% in 28 min, towing braked up to 2,000 kg. Front axle driven by an asynchronous electric motor (short-term overload capability, low friction losses); rear axle permanent-magnet synchronous motor."
+    },
+    {
+      "type": "press",
+      "title": "Skoda Peaq 90x – Full specs",
+      "publisher": "evkx.net",
+      "url": "https://evkx.net/models/skoda/peaq/peaq_90x/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full page fetched 2026-12-14. Peaq 90x: 220 kW (299 hp), total torque 484 Nm (single source; see internal_notes), 0-100 6.7 s, top speed 180 km/h, WLTP range up to 612 km (as low as 523 km in the highest-consumption configuration), battery 91.0/86.0 kWh NMC nominal voltage 350 V 400 V system, DC max 200 kW (0-100% approx 56 min; 10-80% approx 33 min at avg 111 kW), AC 11 kW, charge port right rear, AWD (front induction/asynchronous motor + rear permanent-magnet synchronous motor), ground clearance 183 mm, curb weight 2382 kg, GVW 2816 kg, payload 434 kg, cargo 935/2150 L, frunk 37 L, roof load 75 kg, towing braked 2000 kg / unbraked 750 kg, UK price GBP 57,230 (October 2026), available exclusively in Europe."
+    },
+    {
+      "type": "press",
+      "title": "Skoda Peaq 90x 91 kWh (299 Hp) Electric 4WD",
+      "publisher": "auto-data.net",
+      "url": "https://www.auto-data.net/en/skoda-peaq-90x-91-kwh-299hp-electric-4wd-57360",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Corroborates Peaq 90x: 91 kWh, 299 hp (220 kW), 4WD, electric range 613 km, 0-100 km/h 6.7 s, top speed 180 km/h. (The seven-seat listing on auto-data.net states 0-100 6.8 s.)"
+    },
+    {
+      "type": "oem",
+      "title": "Nya Škoda Peaq – märkets elektriska flaggskepp (Swedish launch press release)",
+      "publisher": "Volkswagen Group Sverige / Škoda Auto",
+      "url": "https://www.vwgroup.se/nyheter--media/pressmeddelanden/2026/06/nya-koda-peaq--markets-elektriska-flaggskepp-med-plats-for-sju-och-en-rackvidd-pa-over-628-kilometer/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (23 June 2026). Sweden: Peaq 90X Selection Explore Edition 694,900 SEK; Peaq 90X Sportline Explore Edition 753,500 SEK. Peaq 90x AWD up to 220 kW (299 hk); range over 596 km per this June release. Towing up to 2,000 kg."
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-12-14T00:00:00Z",
+    "data_quality": "partially_verified",
+    "internal_notes": "Draft prepared 2026-12-14. Variant of the Peaq (year base = Peaq 90 in peaq.json). The Peaq 90x is the all-wheel-drive variant with the same 91/86 kWh battery as the 90 (battery, charging, charge port, V2X and links inherited from the year base); output 220 kW, AWD (rear PMSM + front asynchronous motor), 0-100 6.7 s, range 612 km, towing braked 2,000 kg. OMITTED: system_torque_nm - evkx.net lists 484 Nm but this is a single source and is lower than the rear-wheel-drive Peaq 90's official 545 Nm (Škoda press kit), which is implausible for an AWD variant, so it is not stated. Individual motor outputs are not published (only the 220 kW system figure). DC peak: the year base (Peaq 90) states 199 kW / 28 min (ev-database.org; Škoda press kit); evkx.net lists 200 kW / 33 min for the 90x - the official press-kit time (28 min) is inherited, the discrepancy noted. Weights are from evkx.net (single source; the 90x is heavier than the 90 as expected for AWD). Nominal battery voltage: ev-database.org (Peaq 90, same battery) states 383 V while evkx.net states 350 V for the 90x - the year-base value is inherited."
+  }
+}
