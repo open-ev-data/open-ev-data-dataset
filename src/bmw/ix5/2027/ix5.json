@@ -1,0 +1,296 @@
+{
+  "$schema": "../../../../schema.json",
+  "schema_version": "1.0.0",
+  "year": 2027,
+  "trim": {
+    "slug": "60xdrive",
+    "name": "60 xDrive"
+  },
+  "markets": [
+    "US",
+    "DE",
+    "GB",
+    "IE",
+    "AU"
+  ],
+  "availability": {
+    "status": "announced",
+    "start_year": 2027,
+    "notes": "World premiere June 30, 2026 at BMW Plant Spartanburg (first battery-electric BMW X5). Vehicle production from August 2026 (Spartanburg, global press release); Gen6 high-voltage battery production from December 2026 (Plant Woodruff, EMEA press release). Germany: orders from October 2026 (ev-database.org), market launch from December 2026 (ADAC catalog 'ab 12/26'). Broader EU market launch early 2027 (global press release). US market launch first quarter 2027 (US press release). Australia: available in 2027 (bmw.com.au)."
+  },
+  "powertrain": {
+    "drivetrain": "awd",
+    "system_power_kw": 425,
+    "system_torque_nm": 805,
+    "motors": [
+      {
+        "position": "rear",
+        "type": "eesm",
+        "power_kw": 242,
+        "torque_nm": 500
+      },
+      {
+        "position": "front",
+        "type": "asm",
+        "power_kw": 183,
+        "torque_nm": 305
+      }
+    ]
+  },
+  "battery": {
+    "chemistry": "li-ion",
+    "pack_capacity_kwh_gross": 147.8,
+    "pack_capacity_kwh_net": 141,
+    "heat_pump": true,
+    "preconditioning": {
+      "supported": true,
+      "modes": [
+        "manual",
+        "route_planner",
+        "auto_on_dc"
+      ],
+      "notes": "Manual preconditioning via Central Display or My BMW App; automatic when navigating to a DC charging station in BMW Maps (official BMW US press release, June 30, 2026)."
+    }
+  },
+  "charge_ports": [
+    {
+      "kind": "combo",
+      "connector": "ccs2",
+      "location": {
+        "side": "right",
+        "position": "rear"
+      },
+      "notes": "European markets (DE/GB/IE et al.): CCS2 combo port, rear right. AC max 22 kW, DC max 460 kW."
+    },
+    {
+      "kind": "combo",
+      "connector": "nacs",
+      "location": {
+        "side": "right",
+        "position": "rear"
+      },
+      "notes": "US market: NACS (SAE J3400) port standard per official BMW US press release; rear right; CCS1 (DC) and J1772 (AC) via adapters. US onboard charger 15.4 kW standard."
+    }
+  ],
+  "charging": {
+    "ac": {
+      "max_power_kw": 22,
+      "notes": "EU/AU: 22 kW max (bmw.com.au official technical data; BMWBLOG 'AC charging still caps at 22 kW'). US: 15.4 kW onboard charger standard (official BMW US press release). 0-100% at 7.4 kW: 4 h 55 min (press kit); EU 0-100% at 22 kW: approx 7.5 h (BMWBLOG; bmw.com.au 7:30)."
+    },
+    "dc": {
+      "max_power_kw": 460,
+      "architecture_voltage_class": "800v",
+      "notes": "Peak 460 kW (official, all markets). The pack is electrically split into two 400 V sections, enabling 400 V DC charging via an integrated switching matrix (official BMW US press release; EVChargingStations). US official: approx 170 miles (EPA, preliminary estimate) added in 10 minutes. Battery preconditioning supported (see battery.preconditioning)."
+    },
+    "charging_time": {
+      "dc": [
+        {
+          "charger_power_kw": 460,
+          "from_soc_percent": 10,
+          "to_soc_percent": 80,
+          "time_min": 22,
+          "notes": "US official (BMW US press release June 30, 2026; corroborated by Consumer Reports and bmwusa.com 'as fast as about 22 minutes')."
+        },
+        {
+          "charger_power_kw": 460,
+          "from_soc_percent": 10,
+          "to_soc_percent": 80,
+          "time_min": 23,
+          "notes": "EU/AU official (bmw.com.au technical data 0:23 h; BMWBLOG 23 min; eauto-check; vision-mobility). Market difference, not a data conflict."
+        }
+      ],
+      "ac": [
+        {
+          "power_kw": 7.4,
+          "from_soc_percent": 0,
+          "to_soc_percent": 100,
+          "time_min": 295,
+          "notes": "Official BMW press kit technical data (T0458636EN): 4 h 55 min at 7.4 kW (32 A / 230 V)."
+        },
+        {
+          "power_kw": 22,
+          "from_soc_percent": 0,
+          "to_soc_percent": 100,
+          "time_min": 450,
+          "notes": "EU: approx 7.5 h at 22 kW (BMWBLOG 'full battery in 7.5 hours'; bmw.com.au official '7:30'; greencarlane/elbilradar 450 min)."
+        }
+      ]
+    }
+  },
+  "v2x": {
+    "v2l": {
+      "supported": true,
+      "notes": "Official BMW US press release lists Vehicle-to-Load. Via optional V2L adapter with the BMW Multifunction Charger: up to 2.4 kW (EVChargingStations citing BMW, $195, from Q4 2026); eauto-check lists 3.7 kW - the exact output is adapter/market dependent, therefore no single figure is stated here. EU: bmw.ie states 'prepared for future support of bidirectional charging' (activation timing not published)."
+    },
+    "v2h": {
+      "supported": true,
+      "max_power_kw": 3.6,
+      "notes": "Official BMW US press release lists Vehicle-to-Home. Via optional V2H adapter: up to 3.6 kW (EVChargingStations citing BMW, $350, from Q1 2027). The official US release also lists Vehicle-to-Vehicle (V2V); the schema has no v2v field. EU activation timing: see v2l notes."
+    }
+  },
+  "range": {
+    "rated": [
+      {
+        "cycle": "wltp",
+        "range_km": 845,
+        "notes": "Official BMW global press release: up to 845 km (525 miles) for the iX5 60 xDrive. Full WLTP span 645-845 km depending on equipment (BMWBLOG; panorica). Upper bound used as single value; span documented here."
+      },
+      {
+        "cycle": "epa",
+        "range_km": 734,
+        "notes": "EPA rating 456 miles = 21-inch wheels with summer tires (maximum). Published EPA span 418-456 miles (673-734 km): 447 mi 21-inch all-season, 426 mi 22-inch summer, 418 mi 22-inch all-season (EVChargingStations citing EPA ratings, Nov 2026; bmwusa.com 'up to 418-456 miles, preliminary BMW AG estimations'). The June 2026 US press release cited a preliminary 435 miles (approx 700 km)."
+      }
+    ]
+  },
+  "performance": {
+    "acceleration_0_100_kmh_s": 4.6,
+    "acceleration_0_60_mph_s": 4.4,
+    "top_speed_kmh": 210
+  },
+  "weights": {
+    "curb_weight_kg": 2900
+  },
+  "capacity": {
+    "cargo_l": 655,
+    "cargo_max_l": 1850,
+    "towing_braked_kg": 2700
+  },
+  "software": {
+    "os": "BMW Operating System X",
+    "ota_supported": true,
+    "notes": "BMW Panoramic iDrive with BMW Operating System X; AOSP-based (Android Automotive) software-defined vehicle architecture; over-the-air updates (official BMW US press release)."
+  },
+  "pricing": {
+    "msrp": [
+      {
+        "currency": "USD",
+        "amount": 79800,
+        "country": "US",
+        "year": 2027,
+        "notes": "MSRP announced June 30, 2026; excludes the mandatory $1,450 destination and handling charge (effective minimum $81,250; corroborated by kbb.com and Car and Driver)."
+      },
+      {
+        "currency": "EUR",
+        "amount": 102800,
+        "country": "DE",
+        "year": 2027,
+        "notes": "Grundpreis including VAT (ADAC catalog; ev-database.org DE). Orders opened October 2026; German market launch from December 2026 (ADAC)."
+      }
+    ]
+  },
+  "links": {
+    "manufacturer_url": "https://www.bmw.de/de/neufahrzeuge/x/suv/bmw-ix5.html",
+    "press_kit_url": "https://press.bmwgroup.com/global/article/attachment/T0458636EN/652622"
+  },
+  "sources": [
+    {
+      "type": "oem",
+      "title": "The New BMW X5 and iX5 (US press release)",
+      "publisher": "BMW Group / BMW of North America",
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-x5-and-ix5/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14. US figures: rear EESM 325 hp / 369 lb-ft + front ASM 245 hp / 225 lb-ft, combined 570 hp / 593 lb-ft; NACS port standard (rear right); AC 15.4 kW onboard charger standard; DC up to 460 kW, 10-80% in 22 min; approx 170 miles (EPA, preliminary) added in 10 min; 400 V DC compatibility via integrated switching matrix; V2L/V2H/V2V bidirectional charging; heat pump; battery preconditioning; EPA preliminary 435 miles; 0-60 mph estimated 4.4 s; top speed 130 mph electronically limited; MSRP $79,800 + $1,450 destination; US launch Q1 2027; production Spartanburg."
+    },
+    {
+      "type": "oem",
+      "title": "The new BMW X5 (Global press release + press kit technical data, T0458636EN)",
+      "publisher": "BMW Group",
+      "url": "https://press.bmwgroup.com/global/article/attachment/T0458636EN/652622",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Article text fetched directly (June 30, 2026): WLTP range up to 845 km (525 miles) for the iX5 60 xDrive; 800V technology; bidirectional charging; 120 mm cylindrical cells; EU/PHEV market launch early 2027; vehicle production Spartanburg from August 2026. Technical data table read via search-indexed content at draft time (direct fetch returned article HTML): iX5 60 xDrive 0-100 km/h 4.6 s; top speed 210 km/h (130 mph) electronically limited; AC 0-100% 4 h 55 min at 7.4 kW (32 A / 230 V)."
+    },
+    {
+      "type": "oem",
+      "title": "First glimpse into production: BMW Group Plant Woodruff assembles high-voltage batteries for the new BMW iX5 (EMEA press release)",
+      "publisher": "BMW Group",
+      "url": "https://newsroom.bmwgroup.com/emea/first-glimpse-into-production-bmw-group-plant-woodruff-assembles-high-voltage-batteries-for-the-new-bmw-ix5",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (July 27, 2026). Available energy content 144 kWh in the US and 141 kWh in the EU (net) - the same Gen6 pack; cell-to-pack cylindrical cells; largest high-voltage battery of any fully-electric BMW to date; battery series production from December 2026."
+    },
+    {
+      "type": "oem",
+      "title": "BMW iX5 model page (Germany)",
+      "publisher": "BMW",
+      "url": "https://www.bmw.de/de/neufahrzeuge/x/suv/bmw-ix5.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "0-100 km/h 4.6 s; top speed 210 km/h; max torque 805 Nm. Direct fetch timed out at draft time; figures taken from indexed page content."
+    },
+    {
+      "type": "oem",
+      "title": "BMW iX5 (G65) technical data (Australia)",
+      "publisher": "BMW",
+      "url": "https://bmw.com.au/en/models/x-series/suv/bmw-ix5-technical-data.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "0-100 km/h 4.6 s; top speed 210 km/h; max torque 805 Nm; maximum AC charging power 22 kW; DC 10-80% 0:23 h; 'The BMW iX5 60 xDrive will be available in 2027.' Direct fetch timed out at draft time; figures taken from indexed page content."
+    },
+    {
+      "type": "oem",
+      "title": "New BMW iX5 (2027) model page (Ireland)",
+      "publisher": "BMW",
+      "url": "https://www.bmw.ie/en/all-models/x-series/suv/bmw-ix5.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "IE market page ('Register your interest'); 'The BMW iX5 is prepared for future support of bidirectional charging' - EU activation timing not published. Read via indexed content at draft time."
+    },
+    {
+      "type": "oem",
+      "title": "BMW iX5 SUV model overview (United States)",
+      "publisher": "BMW of North America",
+      "url": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix5.html",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "'Fully charged, the new BMW iX5 60 xDrive has a range of up to 418-456 miles. All ranges depicted are preliminary BMW AG estimations.' Also 'charges from 10-80% in as fast as about 22 [minutes]'. Direct fetch timed out at draft time; figures from indexed content."
+    },
+    {
+      "type": "press",
+      "title": "2027 BMW iX5 Specs: Range, Charging, Power, Weight, and Towing",
+      "publisher": "BMWBLOG",
+      "url": "https://bmwblog.com/2026/06/30/2027-bmw-ix5-specs-range-charging-power-weight-towing",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (June 30, 2026). EU figures: net 141 kWh; WLTP 645-845 km; DC 460 kW, 10-80% in 23 min; AC caps at 22 kW, 0-100% in 7.5 h; 425 kW / 578 hp (PS); 805 Nm / 593 lb-ft; 0-100 km/h (62 mph) 4.6 s; top speed 130 mph / 210 km/h; towing up to 2,700 kg (5,952 lbs); length 4,994 mm, width 2,000 mm, height 1,748 mm; ground clearance 199 mm; weight 2,900 kg (6,393 lbs) incl. +75 kg EU kerb weight allowance; cargo 655-1,850 L."
+    },
+    {
+      "type": "press",
+      "title": "2027 BMW iX5: Range, Price, and Charging",
+      "publisher": "EVChargingStations (State of Charge)",
+      "url": "https://evchargingstations.com/chargingnews/2027-bmw-ix5-range-price",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Full article fetched 2026-12-14 (Nov 16, 2026). EPA documents: total pack capacity 147.8 kWh, pack voltage 705 V. Published EPA ratings 418-456 mi (456 = 21-inch summer, 447 = 21-inch all-season, 426 = 22-inch summer, 418 = 22-inch all-season). EPA consumption 82-89 MPGe (379-411 Wh/mi incl. charging losses). NACS inlet rear right (US); CCS1/J1772 via adapters. US 15.4 kW onboard charger. V2L adapter up to 2.4 kW ($195, Q4 2026); V2H adapter up to 3.6 kW ($350, Q1 2027); claims V2G included (conflicts with eauto-check 'V2G: No' - therefore omitted). 46120 cells (46 mm x 120 mm), cell-to-pack; AESC as cell supplier 'as far as we know' (unconfirmed); pack split into two 400 V sections."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX5 60 xDrive (ab 12/26): Technische Daten, Bilder, Preise",
+      "publisher": "ADAC",
+      "url": "https://adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix5/g65/351775",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Grundpreis 102,800 EUR; consumption 19.8 kWh/100 km; 425 kW (578 PS); CO2 efficiency class A; German market launch from December 2026 ('ab 12/26'); heat pump 'Serie' (standard). Read via indexed content at draft time."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX5 60 xDrive (MY27)",
+      "publisher": "ev-database.org",
+      "url": "https://ev-database.org/de/pkw/3664/BMW-iX5-60-xDrive",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Orderable from October 2026 (DE); base price 102,800 EUR incl. VAT; usable battery 141.0 kWh; real-world range estimate 670 km at 210 Wh/km (ev-database's own estimate, not official). Read via indexed content at draft time."
+    },
+    {
+      "type": "press",
+      "title": "BMW iX5 60 xDrive",
+      "publisher": "eauto-check.de",
+      "url": "https://eauto-check.de/en/car/bmw-ix5-60-xdrive-3664",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "Heat pump standard; V2L yes (listed 3.7 kW - conflicts with EVChargingStations adapter figure 2.4 kW, output therefore omitted); V2H (DC) yes; V2G no (conflicts with EVChargingStations - V2G omitted); DC 10-80% approx 23 min at up to 460 kW. Also lists platform 'BMW CLAR' (not verified). Read via indexed content at draft time."
+    },
+    {
+      "type": "press",
+      "title": "2027 BMW iX5 Price, Pictures, Release Date & More",
+      "publisher": "Kelley Blue Book",
+      "url": "https://www.kbb.com/bmw/ix5/",
+      "accessed_at": "2026-12-14T00:00:00Z",
+      "notes": "iX5 60 xDrive from $81,250 including $1,450 destination fee; availability first quarter 2027. Read via indexed content at draft time."
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-12-14T00:00:00Z",
+    "data_quality": "partially_verified",
+    "internal_notes": "Draft prepared 2026-12-14 for upstream contribution. Market-specific differences documented in notes (US vs EU: battery net 144/141 kWh, AC 15.4/22 kW, DC 10-80% 22/23 min, port NACS/CCS2). Official EU consumption figure not confirmed at announcement (global release: 'Provisional figures ... EnVKV data not available yet'); efficiency omitted - spans (EPA 379-411 Wh/mi; WLTP 19.8-23.9 kWh/100 km) documented in source notes. 0-60 mph 4.4 s is a BMW estimate (preliminary). Gross 147.8 kWh from EPA documents via EVChargingStations. Doors=5 per dataset convention for BMW SUVs (tailgate counted); US sources count 4 doors."
+  }
+}
